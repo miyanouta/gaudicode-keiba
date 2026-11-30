@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-29T21:56:56.415Z",
+  "generatedAt": "2026-11-30T02:54:11.731Z",
   "source": "netkeiba (JRA)",
   "venues": [
     {
@@ -28,8 +28,8 @@
               "weight": 55,
               "jockey": "大野",
               "trainer": "美浦杉浦",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 472,
+              "bodyWeightDiff": 6,
               "pastRuns": [
                 {
                   "date": "2026-08-16",
@@ -101,8 +101,8 @@
               "weight": 55,
               "jockey": "木幡初",
               "trainer": "美浦深山",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 460,
+              "bodyWeightDiff": -2,
               "pastRuns": [
                 {
                   "date": "2026-07-11",
@@ -157,8 +157,8 @@
               "weight": 53,
               "jockey": "△石田",
               "trainer": "美浦中舘",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 434,
+              "bodyWeightDiff": -2,
               "pastRuns": [
                 {
                   "date": "2026-10-17",
@@ -251,11 +251,11 @@
               "weight": 55,
               "jockey": "菊沢",
               "trainer": "美浦菊沢",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 430,
+              "bodyWeightDiff": 4,
               "pastRuns": [],
               "score": 0.408,
-              "mark": ""
+              "mark": "△"
             },
             {
               "num": 5,
@@ -266,8 +266,8 @@
               "weight": 55,
               "jockey": "佐々木",
               "trainer": "美浦田中剛",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 492,
+              "bodyWeightDiff": 2,
               "pastRuns": [
                 {
                   "date": "2026-08-29",
@@ -290,7 +290,7 @@
                 }
               ],
               "score": 0.477,
-              "mark": ""
+              "mark": "△"
             },
             {
               "num": 6,
@@ -301,8 +301,8 @@
               "weight": 55,
               "jockey": "伊藤",
               "trainer": "美浦和田雄",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 436,
+              "bodyWeightDiff": -2,
               "pastRuns": [
                 {
                   "date": "2026-10-11",
@@ -379,8 +379,8 @@
               "weight": 53,
               "jockey": "△石神道",
               "trainer": "美浦佐藤吉",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 466,
+              "bodyWeightDiff": 2,
               "pastRuns": [
                 {
                   "date": "2026-07-19",
@@ -433,8 +433,8 @@
               "weight": 55,
               "jockey": "津村",
               "trainer": "美浦西田",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 448,
+              "bodyWeightDiff": 6,
               "pastRuns": [
                 {
                   "date": "2026-09-27",
@@ -487,8 +487,8 @@
               "weight": 55,
               "jockey": "江田照",
               "trainer": "美浦尾関",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 464,
+              "bodyWeightDiff": -10,
               "pastRuns": [
                 {
                   "date": "2026-09-19",
@@ -522,8 +522,8 @@
               "weight": 53,
               "jockey": "◇永島",
               "trainer": "美浦栗田",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 438,
+              "bodyWeightDiff": 2,
               "pastRuns": [
                 {
                   "date": "2026-08-16",
@@ -565,7 +565,7 @@
                 }
               ],
               "score": 0.524,
-              "mark": "△"
+              "mark": "▲"
             },
             {
               "num": 11,
@@ -576,11 +576,11 @@
               "weight": 55,
               "jockey": "岩田望",
               "trainer": "美浦加藤征",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 482,
+              "bodyWeightDiff": 10,
               "pastRuns": [],
               "score": 0.396,
-              "mark": "▲"
+              "mark": ""
             },
             {
               "num": 12,
@@ -591,8 +591,8 @@
               "weight": 53,
               "jockey": "◇小林美",
               "trainer": "美浦松尾",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 458,
+              "bodyWeightDiff": 2,
               "pastRuns": [
                 {
                   "date": "2026-10-12",
@@ -654,7 +654,7 @@
                 }
               ],
               "score": 0.148,
-              "mark": "△"
+              "mark": ""
             },
             {
               "num": 13,
@@ -665,8 +665,8 @@
               "weight": 55,
               "jockey": "松岡",
               "trainer": "美浦柄崎",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 424,
+              "bodyWeightDiff": 4,
               "pastRuns": [
                 {
                   "date": "2026-10-24",
@@ -719,8 +719,8 @@
               "weight": 55,
               "jockey": "原",
               "trainer": "美浦青木",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 420,
+              "bodyWeightDiff": 0,
               "pastRuns": [
                 {
                   "date": "2026-10-10",
@@ -754,8 +754,8 @@
               "weight": 54,
               "jockey": "☆長浜",
               "trainer": "美浦平岩",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 434,
+              "bodyWeightDiff": -12,
               "pastRuns": [],
               "score": 0.392,
               "mark": ""
@@ -769,8 +769,8 @@
               "weight": 55,
               "jockey": "内田博",
               "trainer": "美浦深山",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 460,
+              "bodyWeightDiff": 0,
               "pastRuns": [
                 {
                   "date": "2026-10-10",
@@ -802,213 +802,81 @@
               "name": "エコロブラン"
             },
             "sanrenpuku": [
-              "8-11-14",
-              "8-12-14",
-              "8-11-12"
+              "8-10-14",
+              "5-8-14",
+              "5-8-10"
             ],
             "sanrentan": [
-              "8→14→11",
-              "8→11→14"
+              "8→14→10",
+              "8→10→14"
             ],
             "plans": {
               "teppan": [
-                "8-10-14",
-                "8-10-11",
-                "8-10-12",
-                "10-11-14"
+                "8-9-14",
+                "8-9-10",
+                "5-8-9",
+                "9-10-14"
               ],
               "balance": [
-                "8-10-14",
-                "8-10-11",
-                "8-10-12",
-                "10-11-14",
-                "8-11-14",
-                "8-12-14",
-                "8-11-12"
-              ],
-              "shoubu": [
-                "8-10-14",
-                "8-10-11",
-                "8-10-12",
-                "10-11-14",
-                "8-11-14",
-                "8-12-14",
-                "8-11-12",
-                "11-12-14",
-                "10-12-14",
-                "10-11-12"
-              ]
-            },
-            "plansTan": {
-              "teppan": [
-                "8→14→10",
-                "8→10→14",
-                "10→8→14",
-                "14→8→10"
-              ],
-              "balance": [
-                "8→14→10",
-                "8→10→14",
-                "10→8→14",
-                "14→8→10",
-                "8→14→11",
-                "8→11→14",
-                "10→14→8"
-              ],
-              "shoubu": [
-                "8→14→10",
-                "8→10→14",
-                "10→8→14",
-                "14→8→10",
-                "8→14→11",
-                "8→11→14",
-                "10→14→8",
-                "8→14→12",
-                "8→11→10",
-                "8→11→12",
-                "8→10→11",
-                "8→10→12"
-              ]
-            },
-            "ana": {
-              "num": 10,
-              "name": "サザンヴィターレ",
-              "reason": "人気6位ながらエンジンスコア3位の一発候補"
-            },
-            "comment": "【人気ベース再構成】◎8番 エコロブラン（1番人気）。\n対抗は○14番 クールランナー、▲は11番 ミーアキース。\n穴候補は10番 サザンヴィターレ（人気6位ながらエンジンスコア3位の一発候補）。",
-            "basis": "popana",
-            "popAt": "2026-11-30T00:14:47.270Z",
-            "morning": {
-              "honmei": {
-                "num": 8,
-                "name": "エコロブラン"
-              },
-              "ana": {
-                "num": 9,
-                "name": "ローブリッター",
-                "reason": "前走7着（12頭）がありながらスコア9位の一発候補"
-              },
-              "plans": {
-                "teppan": [
-                  "8-9-14",
-                  "8-9-10",
-                  "5-8-9",
-                  "9-10-14"
-                ],
-                "balance": [
-                  "8-9-14",
-                  "8-9-10",
-                  "5-8-9",
-                  "9-10-14",
-                  "8-10-14",
-                  "5-8-14",
-                  "5-8-10"
-                ],
-                "shoubu": [
-                  "8-9-14",
-                  "8-9-10",
-                  "5-8-9",
-                  "9-10-14",
-                  "8-10-14",
-                  "5-8-14",
-                  "5-8-10",
-                  "5-10-14",
-                  "5-9-14",
-                  "5-9-10"
-                ]
-              },
-              "plansTan": {
-                "teppan": [
-                  "8→14→9",
-                  "8→9→14",
-                  "9→8→14",
-                  "14→8→9"
-                ],
-                "balance": [
-                  "8→14→9",
-                  "8→9→14",
-                  "9→8→14",
-                  "14→8→9",
-                  "8→14→10",
-                  "8→10→14",
-                  "9→14→8"
-                ],
-                "shoubu": [
-                  "8→14→9",
-                  "8→9→14",
-                  "9→8→14",
-                  "14→8→9",
-                  "8→14→10",
-                  "8→10→14",
-                  "9→14→8",
-                  "8→14→5",
-                  "8→10→9",
-                  "8→10→5",
-                  "8→9→10",
-                  "8→9→5"
-                ]
-              },
-              "sanrenpuku": [
+                "8-9-14",
+                "8-9-10",
+                "5-8-9",
+                "9-10-14",
                 "8-10-14",
                 "5-8-14",
                 "5-8-10"
               ],
-              "sanrentan": [
-                "8→14→10",
-                "8→10→14"
-              ],
-              "comment": "◎8番 エコロブラン（スコア0.787）。近走は3-5着で評価最上位。\n対抗は○14番 クールランナー、▲は10番 サザンヴィターレ。\n穴候補は9番 ローブリッター（前走7着（12頭）がありながらスコア9位の一発候補）。"
+              "shoubu": [
+                "8-9-14",
+                "8-9-10",
+                "5-8-9",
+                "9-10-14",
+                "8-10-14",
+                "5-8-14",
+                "5-8-10",
+                "5-10-14",
+                "5-9-14",
+                "5-9-10"
+              ]
             },
-            "changedAt": "2026-11-30T00:14:47.271Z",
-            "changeReasons": [
-              "popana"
-            ]
+            "plansTan": {
+              "teppan": [
+                "8→14→9",
+                "8→9→14",
+                "9→8→14",
+                "14→8→9"
+              ],
+              "balance": [
+                "8→14→9",
+                "8→9→14",
+                "9→8→14",
+                "14→8→9",
+                "8→14→10",
+                "8→10→14",
+                "9→14→8"
+              ],
+              "shoubu": [
+                "8→14→9",
+                "8→9→14",
+                "9→8→14",
+                "14→8→9",
+                "8→14→10",
+                "8→10→14",
+                "9→14→8",
+                "8→14→5",
+                "8→10→9",
+                "8→10→5",
+                "8→9→10",
+                "8→9→5"
+              ]
+            },
+            "ana": {
+              "num": 9,
+              "name": "ローブリッター",
+              "reason": "前走7着（12頭）がありながらスコア9位の一発候補"
+            },
+            "comment": "◎8番 エコロブラン（スコア0.787）。近走は3-5着で評価最上位。\n対抗は○14番 クールランナー、▲は10番 サザンヴィターレ。\n穴候補は9番 ローブリッター（前走7着（12頭）がありながらスコア9位の一発候補）。"
           },
-          "morningMarks": {
-            "1": "",
-            "2": "",
-            "3": "",
-            "4": "△",
-            "5": "△",
-            "6": "",
-            "7": "",
-            "8": "◎",
-            "9": "",
-            "10": "▲",
-            "11": "",
-            "12": "",
-            "13": "",
-            "14": "○",
-            "15": "",
-            "16": "△"
-          },
-          "odds": {
-            "10-11-12": 227.6,
-            "10-11-14": 117.9,
-            "10-12-14": 297.9,
-            "11-12-14": 67,
-            "8-10-11": 27.5,
-            "8-10-12": 61.6,
-            "8-10-14": 24.2,
-            "8-11-12": 15.3,
-            "8-11-14": 4.5,
-            "8-12-14": 13.5
-          },
-          "oddsTan": {
-            "10-8-14": 479.1,
-            "10-14-8": 701.4,
-            "14-8-10": 160.9,
-            "8-10-11": 118.9,
-            "8-10-12": 189.3,
-            "8-10-14": 99.4,
-            "8-11-10": 52.4,
-            "8-11-12": 29.4,
-            "8-11-14": 11.5,
-            "8-14-10": 47.5,
-            "8-14-11": 12.3,
-            "8-14-12": 28.1
-          },
-          "oddsAt": "2026-11-30T01:13:53.992Z",
           "result": {
             "top3": [
               11,
@@ -1051,11 +919,11 @@
               "weight": 56,
               "jockey": "横山武",
               "trainer": "栗東須貝",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 492,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.408,
-              "mark": "△"
+              "mark": ""
             },
             {
               "num": 2,
@@ -1066,8 +934,8 @@
               "weight": 56,
               "jockey": "丹内",
               "trainer": "美浦清水英",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 464,
+              "bodyWeightDiff": 10,
               "pastRuns": [
                 {
                   "date": "2026-09-20",
@@ -1113,7 +981,7 @@
                 }
               ],
               "score": 0.425,
-              "mark": ""
+              "mark": "△"
             },
             {
               "num": 3,
@@ -1124,8 +992,8 @@
               "weight": 56,
               "jockey": "Ｃデムーロ",
               "trainer": "栗東高野",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 462,
+              "bodyWeightDiff": 12,
               "pastRuns": [
                 {
                   "date": "2026-07-12",
@@ -1161,8 +1029,8 @@
               "weight": 56,
               "jockey": "木幡巧",
               "trainer": "美浦牧",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 474,
+              "bodyWeightDiff": -2,
               "pastRuns": [
                 {
                   "date": "2026-10-04",
@@ -1236,8 +1104,8 @@
               "weight": 53,
               "jockey": "◇今村",
               "trainer": "美浦鈴木慎",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 470,
+              "bodyWeightDiff": 2,
               "pastRuns": [],
               "score": 0.42,
               "mark": ""
@@ -1251,8 +1119,8 @@
               "weight": 56,
               "jockey": "マーカンド",
               "trainer": "栗東佐藤悠",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 518,
+              "bodyWeightDiff": 12,
               "pastRuns": [
                 {
                   "date": "2026-07-04",
@@ -1277,7 +1145,7 @@
                 }
               ],
               "score": 0.406,
-              "mark": "△"
+              "mark": ""
             },
             {
               "num": 7,
@@ -1288,8 +1156,8 @@
               "weight": 56,
               "jockey": "プーシャン",
               "trainer": "美浦手塚徳",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 430,
+              "bodyWeightDiff": 2,
               "pastRuns": [],
               "score": 0.396,
               "mark": ""
@@ -1303,8 +1171,8 @@
               "weight": 56,
               "jockey": "ルメール",
               "trainer": "美浦手塚久",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 498,
+              "bodyWeightDiff": -4,
               "pastRuns": [
                 {
                   "date": "2026-09-22",
@@ -1340,8 +1208,8 @@
               "weight": 56,
               "jockey": "柴田大",
               "trainer": "美浦嘉藤",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 452,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.396,
               "mark": ""
@@ -1355,8 +1223,8 @@
               "weight": 56,
               "jockey": "原",
               "trainer": "美浦青木",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 468,
+              "bodyWeightDiff": 6,
               "pastRuns": [
                 {
                   "date": "2026-10-10",
@@ -1417,7 +1285,7 @@
                 }
               ],
               "score": 0.577,
-              "mark": ""
+              "mark": "▲"
             },
             {
               "num": 11,
@@ -1428,8 +1296,8 @@
               "weight": 56,
               "jockey": "大野",
               "trainer": "美浦杉浦",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 488,
+              "bodyWeightDiff": -2,
               "pastRuns": [
                 {
                   "date": "2026-10-18",
@@ -1464,8 +1332,8 @@
               "weight": 56,
               "jockey": "江田照",
               "trainer": "美浦深山",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 430,
+              "bodyWeightDiff": 2,
               "pastRuns": [
                 {
                   "date": "2026-08-23",
@@ -1541,8 +1409,8 @@
               "weight": 52,
               "jockey": "▲河原田",
               "trainer": "美浦村田",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 390,
+              "bodyWeightDiff": 2,
               "pastRuns": [
                 {
                   "date": "2026-08-29",
@@ -1599,8 +1467,8 @@
               "weight": 56,
               "jockey": "吉村",
               "trainer": "栗東清水久",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 484,
+              "bodyWeightDiff": 14,
               "pastRuns": [
                 {
                   "date": "2026-10-24",
@@ -1698,8 +1566,8 @@
               "weight": 54,
               "jockey": "△石田",
               "trainer": "美浦中川",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 444,
+              "bodyWeightDiff": 6,
               "pastRuns": [
                 {
                   "date": "2026-06-21",
@@ -1733,8 +1601,8 @@
               "weight": 56,
               "jockey": "石橋脩",
               "trainer": "美浦松永康",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 472,
+              "bodyWeightDiff": -4,
               "pastRuns": [
                 {
                   "date": "2026-10-18",
@@ -1777,7 +1645,7 @@
                 }
               ],
               "score": 0.54,
-              "mark": "▲"
+              "mark": "△"
             }
           ],
           "prediction": {
@@ -1786,213 +1654,81 @@
               "name": "ウィクフォード"
             },
             "sanrenpuku": [
+              "3-8-10",
               "3-8-16",
-              "3-8-14",
-              "3-14-16"
+              "3-10-16"
             ],
             "sanrentan": [
-              "3→8→16",
-              "3→16→8"
+              "3→8→10",
+              "3→10→8"
             ],
             "plans": {
               "teppan": [
-                "3-5-8",
-                "3-5-16",
-                "3-5-14",
-                "5-8-16"
-              ],
-              "balance": [
-                "3-5-8",
-                "3-5-16",
-                "3-5-14",
-                "5-8-16",
-                "3-8-16",
                 "3-8-14",
-                "3-14-16"
-              ],
-              "shoubu": [
-                "3-5-8",
-                "3-5-16",
-                "3-5-14",
-                "5-8-16",
-                "3-8-16",
-                "3-8-14",
+                "3-10-14",
                 "3-14-16",
-                "8-14-16",
-                "5-8-14",
-                "5-14-16"
-              ]
-            },
-            "plansTan": {
-              "teppan": [
-                "3→8→5",
-                "3→5→8",
-                "5→3→8",
-                "8→3→5"
+                "8-10-14"
               ],
               "balance": [
-                "3→8→5",
-                "3→5→8",
-                "5→3→8",
-                "8→3→5",
-                "3→8→16",
-                "3→16→8",
-                "5→8→3"
-              ],
-              "shoubu": [
-                "3→8→5",
-                "3→5→8",
-                "5→3→8",
-                "8→3→5",
-                "3→8→16",
-                "3→16→8",
-                "5→8→3",
-                "3→8→14",
-                "3→16→5",
-                "3→16→14",
-                "3→5→16",
-                "3→5→14"
-              ]
-            },
-            "ana": {
-              "num": 5,
-              "name": "ラブパンダ",
-              "reason": "人気7位ながらエンジンスコア7位の一発候補"
-            },
-            "comment": "【人気ベース再構成】◎3番 ウィクフォード（1番人気）。\n対抗は○8番 テンポアニマート、▲は16番 ポルターガイスト。\n穴候補は5番 ラブパンダ（人気7位ながらエンジンスコア7位の一発候補）。",
-            "basis": "popana",
-            "popAt": "2026-11-30T01:14:06.235Z",
-            "morning": {
-              "honmei": {
-                "num": 3,
-                "name": "ウィクフォード"
-              },
-              "ana": {
-                "num": 14,
-                "name": "ドナズエクリプス",
-                "reason": "2走前2着（14頭）・勝ち馬と0.1秒差の接戦がありながらスコア5位の一発候補"
-              },
-              "plans": {
-                "teppan": [
-                  "3-8-14",
-                  "3-10-14",
-                  "3-14-16",
-                  "8-10-14"
-                ],
-                "balance": [
-                  "3-8-14",
-                  "3-10-14",
-                  "3-14-16",
-                  "8-10-14",
-                  "3-8-10",
-                  "3-8-16",
-                  "3-10-16"
-                ],
-                "shoubu": [
-                  "3-8-14",
-                  "3-10-14",
-                  "3-14-16",
-                  "8-10-14",
-                  "3-8-10",
-                  "3-8-16",
-                  "3-10-16",
-                  "8-10-16",
-                  "8-14-16",
-                  "10-14-16"
-                ]
-              },
-              "plansTan": {
-                "teppan": [
-                  "3→8→14",
-                  "3→14→8",
-                  "14→3→8",
-                  "8→3→14"
-                ],
-                "balance": [
-                  "3→8→14",
-                  "3→14→8",
-                  "14→3→8",
-                  "8→3→14",
-                  "3→8→10",
-                  "3→10→8",
-                  "14→8→3"
-                ],
-                "shoubu": [
-                  "3→8→14",
-                  "3→14→8",
-                  "14→3→8",
-                  "8→3→14",
-                  "3→8→10",
-                  "3→10→8",
-                  "14→8→3",
-                  "3→8→16",
-                  "3→10→14",
-                  "3→10→16",
-                  "3→14→10",
-                  "3→14→16"
-                ]
-              },
-              "sanrenpuku": [
+                "3-8-14",
+                "3-10-14",
+                "3-14-16",
+                "8-10-14",
                 "3-8-10",
                 "3-8-16",
                 "3-10-16"
               ],
-              "sanrentan": [
-                "3→8→10",
-                "3→10→8"
-              ],
-              "comment": "◎3番 ウィクフォード（スコア0.966）。近走は2着で評価最上位。\n対抗は○8番 テンポアニマート、▲は10番 ヴィンチェローズ。\n穴候補は14番 ドナズエクリプス（2走前2着（14頭）・勝ち馬と0.1秒差の接戦がありながらスコア5位の一発候補）。"
+              "shoubu": [
+                "3-8-14",
+                "3-10-14",
+                "3-14-16",
+                "8-10-14",
+                "3-8-10",
+                "3-8-16",
+                "3-10-16",
+                "8-10-16",
+                "8-14-16",
+                "10-14-16"
+              ]
             },
-            "changedAt": "2026-11-30T01:14:06.235Z",
-            "changeReasons": [
-              "popana"
-            ]
+            "plansTan": {
+              "teppan": [
+                "3→8→14",
+                "3→14→8",
+                "14→3→8",
+                "8→3→14"
+              ],
+              "balance": [
+                "3→8→14",
+                "3→14→8",
+                "14→3→8",
+                "8→3→14",
+                "3→8→10",
+                "3→10→8",
+                "14→8→3"
+              ],
+              "shoubu": [
+                "3→8→14",
+                "3→14→8",
+                "14→3→8",
+                "8→3→14",
+                "3→8→10",
+                "3→10→8",
+                "14→8→3",
+                "3→8→16",
+                "3→10→14",
+                "3→10→16",
+                "3→14→10",
+                "3→14→16"
+              ]
+            },
+            "ana": {
+              "num": 14,
+              "name": "ドナズエクリプス",
+              "reason": "2走前2着（14頭）・勝ち馬と0.1秒差の接戦がありながらスコア5位の一発候補"
+            },
+            "comment": "◎3番 ウィクフォード（スコア0.966）。近走は2着で評価最上位。\n対抗は○8番 テンポアニマート、▲は10番 ヴィンチェローズ。\n穴候補は14番 ドナズエクリプス（2走前2着（14頭）・勝ち馬と0.1秒差の接戦がありながらスコア5位の一発候補）。"
           },
-          "morningMarks": {
-            "1": "",
-            "2": "△",
-            "3": "◎",
-            "4": "",
-            "5": "",
-            "6": "",
-            "7": "",
-            "8": "○",
-            "9": "",
-            "10": "▲",
-            "11": "",
-            "12": "",
-            "13": "",
-            "14": "△",
-            "15": "",
-            "16": "△"
-          },
-          "odds": {
-            "3-5-8": 103.7,
-            "3-5-14": 282,
-            "3-5-16": 120.2,
-            "3-8-14": 21.3,
-            "3-8-16": 11,
-            "3-14-16": 13.6,
-            "5-8-14": 275.7,
-            "5-8-16": 128.1,
-            "5-14-16": 153.9,
-            "8-14-16": 19.7
-          },
-          "oddsTan": {
-            "3-5-8": 656,
-            "3-5-14": 1426.1,
-            "3-5-16": 906.4,
-            "3-8-5": 330.6,
-            "3-8-14": 77,
-            "3-8-16": 45.1,
-            "3-16-5": 425.7,
-            "3-16-8": 41.7,
-            "3-16-14": 49.5,
-            "5-3-8": 1222.6,
-            "5-8-3": 1337.1,
-            "8-3-5": 381.4
-          },
-          "oddsAt": "2026-11-30T02:13:56.325Z",
           "result": {
             "top3": [
               1,
@@ -2035,10 +1771,10 @@
               "weight": 56,
               "jockey": "菅原明",
               "trainer": "美浦高木",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 462,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
-              "score": 0.41,
+              "score": 0.409,
               "mark": ""
             },
             {
@@ -2050,8 +1786,8 @@
               "weight": 56,
               "jockey": "黛",
               "trainer": "美浦伊藤圭",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 492,
+              "bodyWeightDiff": -6,
               "pastRuns": [
                 {
                   "date": "2026-07-11",
@@ -2106,8 +1842,8 @@
               "weight": 55,
               "jockey": "国分恭",
               "trainer": "美浦小笠",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 434,
+              "bodyWeightDiff": -6,
               "pastRuns": [
                 {
                   "date": "2026-10-24",
@@ -2129,7 +1865,7 @@
                   "valid": true
                 }
               ],
-              "score": 0.346,
+              "score": 0.345,
               "mark": ""
             },
             {
@@ -2141,8 +1877,8 @@
               "weight": 56,
               "jockey": "柴田大",
               "trainer": "美浦嘉藤",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 452,
+              "bodyWeightDiff": 2,
               "pastRuns": [
                 {
                   "date": "2026-09-22",
@@ -2233,8 +1969,8 @@
               "weight": 54,
               "jockey": "◇小林美",
               "trainer": "美浦尾形",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 482,
+              "bodyWeightDiff": 2,
               "pastRuns": [
                 {
                   "date": "2026-09-06",
@@ -2301,7 +2037,7 @@
                 }
               ],
               "score": 0.633,
-              "mark": "▲"
+              "mark": "○"
             },
             {
               "num": 6,
@@ -2312,10 +2048,10 @@
               "weight": 56,
               "jockey": "佐々木",
               "trainer": "栗東橋田",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 482,
+              "bodyWeightDiff": 2,
               "pastRuns": [],
-              "score": 0.398,
+              "score": 0.397,
               "mark": ""
             },
             {
@@ -2327,8 +2063,8 @@
               "weight": 56,
               "jockey": "武藤",
               "trainer": "美浦武藤",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 464,
+              "bodyWeightDiff": 6,
               "pastRuns": [
                 {
                   "date": "2026-10-17",
@@ -2381,8 +2117,8 @@
               "weight": 56,
               "jockey": "ムーア",
               "trainer": "美浦堀",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 508,
+              "bodyWeightDiff": 8,
               "pastRuns": [
                 {
                   "date": "2026-07-26",
@@ -2418,8 +2154,8 @@
               "weight": 56,
               "jockey": "Ｃデムーロ",
               "trainer": "栗東田中克",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 490,
+              "bodyWeightDiff": 6,
               "pastRuns": [
                 {
                   "date": "2026-07-05",
@@ -2460,7 +2196,7 @@
                   "valid": true
                 }
               ],
-              "score": 0.272,
+              "score": 0.271,
               "mark": ""
             },
             {
@@ -2472,11 +2208,11 @@
               "weight": 56,
               "jockey": "荻野極",
               "trainer": "美浦畠山",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 530,
+              "bodyWeightDiff": 16,
               "pastRuns": [],
-              "score": 0.398,
-              "mark": "○"
+              "score": 0.397,
+              "mark": ""
             },
             {
               "num": 11,
@@ -2487,11 +2223,11 @@
               "weight": 56,
               "jockey": "丹内",
               "trainer": "美浦奥平",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 508,
+              "bodyWeightDiff": 6,
               "pastRuns": [],
-              "score": 0.398,
-              "mark": "△"
+              "score": 0.397,
+              "mark": ""
             },
             {
               "num": 12,
@@ -2502,8 +2238,8 @@
               "weight": 56,
               "jockey": "杉原",
               "trainer": "美浦石栗",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 480,
+              "bodyWeightDiff": 8,
               "pastRuns": [
                 {
                   "date": "2026-09-12",
@@ -2570,7 +2306,7 @@
                 }
               ],
               "score": 0.538,
-              "mark": ""
+              "mark": "△"
             },
             {
               "num": 13,
@@ -2581,8 +2317,8 @@
               "weight": 54,
               "jockey": "△石田",
               "trainer": "栗東高柳大",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 472,
+              "bodyWeightDiff": -8,
               "pastRuns": [
                 {
                   "date": "2026-08-29",
@@ -2607,7 +2343,7 @@
                 }
               ],
               "score": 0.593,
-              "mark": ""
+              "mark": "▲"
             },
             {
               "num": 14,
@@ -2618,10 +2354,10 @@
               "weight": 56,
               "jockey": "木幡育",
               "trainer": "美浦松永康",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 462,
+              "bodyWeightDiff": -8,
               "pastRuns": [],
-              "score": 0.386,
+              "score": 0.385,
               "mark": ""
             },
             {
@@ -2633,8 +2369,8 @@
               "weight": 56,
               "jockey": "鮫島駿",
               "trainer": "栗東柴田",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 466,
+              "bodyWeightDiff": 4,
               "pastRuns": [
                 {
                   "date": "2026-09-05",
@@ -2656,42 +2392,7 @@
                   "valid": true
                 }
               ],
-              "score": 0.387,
-              "mark": ""
-            },
-            {
-              "num": 16,
-              "horseId": "2024101280",
-              "waku": 8,
-              "name": "メテオテソーロ",
-              "sexAge": "牡2",
-              "weight": 56,
-              "jockey": "木幡巧",
-              "trainer": "美浦牧",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
-              "pastRuns": [
-                {
-                  "date": "2026-10-18",
-                  "venue": "東京",
-                  "raceName": "2歳新馬",
-                  "surface": "ダ",
-                  "distance": 1600,
-                  "going": "良",
-                  "pos": 9,
-                  "field": 16,
-                  "popularity": 7,
-                  "jockey": "木幡巧也",
-                  "carriedWeight": 56,
-                  "corners": [
-                    2,
-                    2
-                  ],
-                  "margin": 3.8,
-                  "valid": true
-                }
-              ],
-              "score": 0.338,
+              "score": 0.386,
               "mark": ""
             }
           ],
@@ -2701,213 +2402,81 @@
               "name": "サトノフルーク"
             },
             "sanrenpuku": [
-              "5-8-10",
-              "8-10-11",
-              "5-8-11"
+              "5-8-13",
+              "5-7-8",
+              "7-8-13"
             ],
             "sanrentan": [
-              "8→10→5",
-              "8→5→10"
+              "8→5→13",
+              "8→13→5"
             ],
             "plans": {
               "teppan": [
-                "7-8-10",
-                "5-7-8",
-                "7-8-11",
-                "5-7-10"
+                "5-8-12",
+                "8-12-13",
+                "7-8-12",
+                "5-12-13"
               ],
               "balance": [
-                "7-8-10",
-                "5-7-8",
-                "7-8-11",
-                "5-7-10",
-                "5-8-10",
-                "8-10-11",
-                "5-8-11"
-              ],
-              "shoubu": [
-                "7-8-10",
-                "5-7-8",
-                "7-8-11",
-                "5-7-10",
-                "5-8-10",
-                "8-10-11",
-                "5-8-11",
-                "5-10-11",
-                "7-10-11",
-                "5-7-11"
-              ]
-            },
-            "plansTan": {
-              "teppan": [
-                "8→10→7",
-                "8→7→10",
-                "7→8→10",
-                "10→8→7"
-              ],
-              "balance": [
-                "8→10→7",
-                "8→7→10",
-                "7→8→10",
-                "10→8→7",
-                "8→10→5",
-                "8→5→10",
-                "7→10→8"
-              ],
-              "shoubu": [
-                "8→10→7",
-                "8→7→10",
-                "7→8→10",
-                "10→8→7",
-                "8→10→5",
-                "8→5→10",
-                "7→10→8",
-                "8→10→11",
-                "8→5→7",
-                "8→5→11",
-                "8→7→5",
-                "8→7→11"
-              ]
-            },
-            "ana": {
-              "num": 7,
-              "name": "シャインフォード",
-              "reason": "人気5位ながらエンジンスコア4位の一発候補"
-            },
-            "comment": "【人気ベース再構成】◎8番 サトノフルーク（1番人気）。\n対抗は○10番 ポッドコーディア、▲は5番 アオイノリプー。\n穴候補は7番 シャインフォード（人気5位ながらエンジンスコア4位の一発候補）。",
-            "basis": "popana",
-            "popAt": "2026-11-30T01:14:06.305Z",
-            "morning": {
-              "honmei": {
-                "num": 8,
-                "name": "サトノフルーク"
-              },
-              "ana": {
-                "num": 12,
-                "name": "ナムラダックス",
-                "reason": "前走3着（12頭）がありながらスコア5位の一発候補"
-              },
-              "plans": {
-                "teppan": [
-                  "5-8-12",
-                  "8-12-13",
-                  "7-8-12",
-                  "5-12-13"
-                ],
-                "balance": [
-                  "5-8-12",
-                  "8-12-13",
-                  "7-8-12",
-                  "5-12-13",
-                  "5-8-13",
-                  "5-7-8",
-                  "7-8-13"
-                ],
-                "shoubu": [
-                  "5-8-12",
-                  "8-12-13",
-                  "7-8-12",
-                  "5-12-13",
-                  "5-8-13",
-                  "5-7-8",
-                  "7-8-13",
-                  "5-7-13",
-                  "5-7-12",
-                  "7-12-13"
-                ]
-              },
-              "plansTan": {
-                "teppan": [
-                  "8→5→12",
-                  "8→12→5",
-                  "12→8→5",
-                  "5→8→12"
-                ],
-                "balance": [
-                  "8→5→12",
-                  "8→12→5",
-                  "12→8→5",
-                  "5→8→12",
-                  "8→5→13",
-                  "8→13→5",
-                  "12→5→8"
-                ],
-                "shoubu": [
-                  "8→5→12",
-                  "8→12→5",
-                  "12→8→5",
-                  "5→8→12",
-                  "8→5→13",
-                  "8→13→5",
-                  "12→5→8",
-                  "8→5→7",
-                  "8→13→12",
-                  "8→13→7",
-                  "8→12→13",
-                  "8→12→7"
-                ]
-              },
-              "sanrenpuku": [
+                "5-8-12",
+                "8-12-13",
+                "7-8-12",
+                "5-12-13",
                 "5-8-13",
                 "5-7-8",
                 "7-8-13"
               ],
-              "sanrentan": [
-                "8→5→13",
-                "8→13→5"
-              ],
-              "comment": "◎8番 サトノフルーク（スコア0.908）。近走は2着で評価最上位。\n対抗は○5番 アオイノリプー、▲は13番 ハリケンライズ。\n穴候補は12番 ナムラダックス（前走3着（12頭）がありながらスコア5位の一発候補）。"
+              "shoubu": [
+                "5-8-12",
+                "8-12-13",
+                "7-8-12",
+                "5-12-13",
+                "5-8-13",
+                "5-7-8",
+                "7-8-13",
+                "5-7-13",
+                "5-7-12",
+                "7-12-13"
+              ]
             },
-            "changedAt": "2026-11-30T01:14:06.305Z",
-            "changeReasons": [
-              "popana"
-            ]
+            "plansTan": {
+              "teppan": [
+                "8→5→12",
+                "8→12→5",
+                "12→8→5",
+                "5→8→12"
+              ],
+              "balance": [
+                "8→5→12",
+                "8→12→5",
+                "12→8→5",
+                "5→8→12",
+                "8→5→13",
+                "8→13→5",
+                "12→5→8"
+              ],
+              "shoubu": [
+                "8→5→12",
+                "8→12→5",
+                "12→8→5",
+                "5→8→12",
+                "8→5→13",
+                "8→13→5",
+                "12→5→8",
+                "8→5→7",
+                "8→13→12",
+                "8→13→7",
+                "8→12→13",
+                "8→12→7"
+              ]
+            },
+            "ana": {
+              "num": 12,
+              "name": "ナムラダックス",
+              "reason": "前走3着（12頭）がありながらスコア5位の一発候補"
+            },
+            "comment": "◎8番 サトノフルーク（スコア0.908）。近走は2着で評価最上位。\n対抗は○5番 アオイノリプー、▲は13番 ハリケンライズ。\n穴候補は12番 ナムラダックス（前走3着（12頭）がありながらスコア5位の一発候補）。"
           },
-          "morningMarks": {
-            "1": "",
-            "2": "△",
-            "3": "",
-            "4": "",
-            "5": "○",
-            "6": "",
-            "7": "△",
-            "8": "◎",
-            "9": "",
-            "10": "",
-            "11": "",
-            "12": "△",
-            "13": "▲",
-            "14": "",
-            "15": "",
-            "16": ""
-          },
-          "odds": {
-            "5-7-8": 34.2,
-            "5-7-10": 156.7,
-            "5-7-11": 437.2,
-            "5-8-10": 15.1,
-            "5-8-11": 47,
-            "5-10-11": 227.8,
-            "7-8-10": 11.7,
-            "7-8-11": 37.2,
-            "7-10-11": 181,
-            "8-10-11": 14.1
-          },
-          "oddsTan": {
-            "10-8-7": 77,
-            "7-8-10": 156.1,
-            "7-10-8": 246.5,
-            "8-5-7": 84.4,
-            "8-5-10": 51.2,
-            "8-5-11": 107,
-            "8-7-5": 77.1,
-            "8-7-10": 38.5,
-            "8-7-11": 84,
-            "8-10-5": 29,
-            "8-10-7": 24.7,
-            "8-10-11": 31.4
-          },
-          "oddsAt": "2026-11-30T02:13:57.502Z",
           "result": {
             "top3": [
               8,
@@ -2950,8 +2519,8 @@
               "weight": 60,
               "jockey": "大江圭",
               "trainer": "美浦竹内",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 458,
+              "bodyWeightDiff": 18,
               "pastRuns": [
                 {
                   "date": "2026-08-23",
@@ -3031,7 +2600,7 @@
                 }
               ],
               "score": 0.273,
-              "mark": ""
+              "mark": "△"
             },
             {
               "num": 2,
@@ -3042,8 +2611,8 @@
               "weight": 60,
               "jockey": "五十嵐",
               "trainer": "美浦三樹",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 512,
+              "bodyWeightDiff": 2,
               "pastRuns": [
                 {
                   "date": "2026-10-10",
@@ -3131,7 +2700,7 @@
                 }
               ],
               "score": 0.489,
-              "mark": "○"
+              "mark": "△"
             },
             {
               "num": 3,
@@ -3142,8 +2711,8 @@
               "weight": 57,
               "jockey": "▲井上",
               "trainer": "美浦田中剛",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 512,
+              "bodyWeightDiff": -2,
               "pastRuns": [
                 {
                   "date": "2026-08-09",
@@ -3210,7 +2779,7 @@
                 }
               ],
               "score": 0.573,
-              "mark": "△"
+              "mark": "▲"
             },
             {
               "num": 4,
@@ -3221,8 +2790,8 @@
               "weight": 60,
               "jockey": "森一",
               "trainer": "栗東昆",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 490,
+              "bodyWeightDiff": -8,
               "pastRuns": [
                 {
                   "date": "2026-08-30",
@@ -3305,7 +2874,7 @@
                 }
               ],
               "score": 0.16,
-              "mark": "▲"
+              "mark": ""
             },
             {
               "num": 5,
@@ -3316,8 +2885,8 @@
               "weight": 60,
               "jockey": "上野",
               "trainer": "美浦尾関",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 512,
+              "bodyWeightDiff": 18,
               "pastRuns": [
                 {
                   "date": "2026-04-12",
@@ -3405,7 +2974,7 @@
                 }
               ],
               "score": 0.095,
-              "mark": "△"
+              "mark": ""
             },
             {
               "num": 6,
@@ -3416,8 +2985,8 @@
               "weight": 58,
               "jockey": "伴",
               "trainer": "美浦戸田",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 472,
+              "bodyWeightDiff": 4,
               "pastRuns": [
                 {
                   "date": "2026-07-05",
@@ -3491,8 +3060,8 @@
               "weight": 60,
               "jockey": "草野",
               "trainer": "美浦和田郎",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 492,
+              "bodyWeightDiff": 2,
               "pastRuns": [
                 {
                   "date": "2026-06-06",
@@ -3587,8 +3156,8 @@
               "weight": 58,
               "jockey": "江田勇",
               "trainer": "美浦伊藤伸",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 534,
+              "bodyWeightDiff": 6,
               "pastRuns": [
                 {
                   "date": "2026-09-20",
@@ -3676,7 +3245,7 @@
                 }
               ],
               "score": 0.297,
-              "mark": ""
+              "mark": "△"
             },
             {
               "num": 9,
@@ -3687,8 +3256,8 @@
               "weight": 60,
               "jockey": "小野寺",
               "trainer": "栗東宮本",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 470,
+              "bodyWeightDiff": 2,
               "pastRuns": [
                 {
                   "date": "2026-06-21",
@@ -3776,7 +3345,7 @@
                 }
               ],
               "score": 0.75,
-              "mark": "△"
+              "mark": "○"
             }
           ],
           "prediction": {
@@ -3785,206 +3354,108 @@
               "name": "サルヴァトーレ"
             },
             "sanrenpuku": [
-              "2-4-7",
+              "3-7-9",
               "2-7-9",
-              "4-7-9"
+              "2-3-7"
             ],
             "sanrentan": [
-              "7→2→4",
-              "7→4→2"
+              "7→9→3",
+              "7→3→9"
             ],
             "plans": {
               "teppan": [
-                "2-3-7",
-                "3-4-7",
-                "3-7-9",
-                "2-3-4"
+                "1-7-9",
+                "1-3-7",
+                "1-2-7",
+                "1-3-9"
               ],
               "balance": [
-                "2-3-7",
-                "3-4-7",
-                "3-7-9",
-                "2-3-4",
-                "2-4-7",
-                "2-7-9",
-                "4-7-9"
-              ],
-              "shoubu": [
-                "2-3-7",
-                "3-4-7",
-                "3-7-9",
-                "2-3-4",
-                "2-4-7",
-                "2-7-9",
-                "4-7-9",
-                "2-4-9",
-                "2-3-9",
-                "3-4-9"
-              ]
-            },
-            "plansTan": {
-              "teppan": [
-                "7→2→3",
-                "7→3→2",
-                "3→7→2",
-                "2→7→3"
-              ],
-              "balance": [
-                "7→2→3",
-                "7→3→2",
-                "3→7→2",
-                "2→7→3",
-                "7→2→4",
-                "7→4→2",
-                "3→2→7"
-              ],
-              "shoubu": [
-                "7→2→3",
-                "7→3→2",
-                "3→7→2",
-                "2→7→3",
-                "7→2→4",
-                "7→4→2",
-                "3→2→7",
-                "7→2→9",
-                "7→4→3",
-                "7→4→9",
-                "7→3→4",
-                "7→3→9"
-              ]
-            },
-            "ana": {
-              "num": 3,
-              "name": "ディアスポラ",
-              "reason": "人気5位ながらエンジンスコア3位の一発候補"
-            },
-            "comment": "【人気ベース再構成】◎7番 サルヴァトーレ（1番人気）。\n対抗は○2番 ノーブルクライ、▲は4番 パワーホール。\n穴候補は3番 ディアスポラ（人気5位ながらエンジンスコア3位の一発候補）。",
-            "basis": "popana",
-            "popAt": "2026-11-30T02:14:09.391Z",
-            "morning": {
-              "honmei": {
-                "num": 7,
-                "name": "サルヴァトーレ"
-              },
-              "ana": {
-                "num": 1,
-                "name": "ユキノエミリオ",
-                "reason": "3走前3着（17頭）・勝ち馬と0.2秒差の接戦がありながらスコア6位の一発候補"
-              },
-              "plans": {
-                "teppan": [
-                  "1-7-9",
-                  "1-3-7",
-                  "1-2-7",
-                  "1-3-9"
-                ],
-                "balance": [
-                  "1-7-9",
-                  "1-3-7",
-                  "1-2-7",
-                  "1-3-9",
-                  "3-7-9",
-                  "2-7-9",
-                  "2-3-7"
-                ],
-                "shoubu": [
-                  "1-7-9",
-                  "1-3-7",
-                  "1-2-7",
-                  "1-3-9",
-                  "3-7-9",
-                  "2-7-9",
-                  "2-3-7",
-                  "2-3-9",
-                  "1-2-9",
-                  "1-2-3"
-                ]
-              },
-              "plansTan": {
-                "teppan": [
-                  "7→9→1",
-                  "7→1→9",
-                  "1→7→9",
-                  "9→7→1"
-                ],
-                "balance": [
-                  "7→9→1",
-                  "7→1→9",
-                  "1→7→9",
-                  "9→7→1",
-                  "7→9→3",
-                  "7→3→9",
-                  "1→9→7"
-                ],
-                "shoubu": [
-                  "7→9→1",
-                  "7→1→9",
-                  "1→7→9",
-                  "9→7→1",
-                  "7→9→3",
-                  "7→3→9",
-                  "1→9→7",
-                  "7→9→2",
-                  "7→3→1",
-                  "7→3→2",
-                  "7→1→3",
-                  "7→1→2"
-                ]
-              },
-              "sanrenpuku": [
+                "1-7-9",
+                "1-3-7",
+                "1-2-7",
+                "1-3-9",
                 "3-7-9",
                 "2-7-9",
                 "2-3-7"
               ],
-              "sanrentan": [
-                "7→9→3",
-                "7→3→9"
-              ],
-              "comment": "◎7番 サルヴァトーレ（スコア0.768）。近走は2-4-10-2着で評価最上位。\n対抗は○9番 ダスク、▲は3番 ディアスポラ。\n穴候補は1番 ユキノエミリオ（3走前3着（17頭）・勝ち馬と0.2秒差の接戦がありながらスコア6位の一発候補）。"
+              "shoubu": [
+                "1-7-9",
+                "1-3-7",
+                "1-2-7",
+                "1-3-9",
+                "3-7-9",
+                "2-7-9",
+                "2-3-7",
+                "2-3-9",
+                "1-2-9",
+                "1-2-3"
+              ]
             },
-            "changedAt": "2026-11-30T02:14:09.391Z",
-            "changeReasons": [
-              "popana"
-            ]
-          },
-          "morningMarks": {
-            "1": "△",
-            "2": "△",
-            "3": "▲",
-            "4": "",
-            "5": "",
-            "6": "",
-            "7": "◎",
-            "8": "△",
-            "9": "○"
+            "plansTan": {
+              "teppan": [
+                "7→9→1",
+                "7→1→9",
+                "1→7→9",
+                "9→7→1"
+              ],
+              "balance": [
+                "7→9→1",
+                "7→1→9",
+                "1→7→9",
+                "9→7→1",
+                "7→9→3",
+                "7→3→9",
+                "1→9→7"
+              ],
+              "shoubu": [
+                "7→9→1",
+                "7→1→9",
+                "1→7→9",
+                "9→7→1",
+                "7→9→3",
+                "7→3→9",
+                "1→9→7",
+                "7→9→2",
+                "7→3→1",
+                "7→3→2",
+                "7→1→3",
+                "7→1→2"
+              ]
+            },
+            "ana": {
+              "num": 1,
+              "name": "ユキノエミリオ",
+              "reason": "3走前3着（17頭）・勝ち馬と0.2秒差の接戦がありながらスコア6位の一発候補"
+            },
+            "comment": "◎7番 サルヴァトーレ（スコア0.768）。近走は2-4-10-2着で評価最上位。\n対抗は○9番 ダスク、▲は3番 ディアスポラ。\n穴候補は1番 ユキノエミリオ（3走前3着（17頭）・勝ち馬と0.2秒差の接戦がありながらスコア6位の一発候補）。"
           },
           "odds": {
-            "2-3-4": 28.5,
-            "2-3-7": 9,
-            "2-3-9": 29.6,
-            "2-4-7": 5.3,
-            "2-4-9": 18.2,
-            "2-7-9": 4,
-            "3-4-7": 23.2,
-            "3-4-9": 73.6,
-            "3-7-9": 21.7,
-            "4-7-9": 13.7
+            "1-2-3": 198.3,
+            "1-2-7": 31.2,
+            "1-2-9": 91.7,
+            "1-3-7": 161.3,
+            "1-3-9": 463.7,
+            "1-7-9": 77,
+            "2-3-7": 9.5,
+            "2-3-9": 34.6,
+            "2-7-9": 3.4,
+            "3-7-9": 26.1
           },
           "oddsTan": {
-            "2-7-3": 31.9,
-            "3-2-7": 118.4,
-            "3-7-2": 116.1,
-            "7-2-3": 26.4,
-            "7-2-4": 16.5,
-            "7-2-9": 9.5,
-            "7-3-2": 61.7,
-            "7-3-4": 101.7,
-            "7-3-9": 102.4,
-            "7-4-2": 29.3,
-            "7-4-3": 78.3,
-            "7-4-9": 46.5
+            "1-7-9": 1348.2,
+            "1-9-7": 1612.4,
+            "7-1-2": 255.4,
+            "7-1-3": 949.7,
+            "7-1-9": 492,
+            "7-3-1": 606.4,
+            "7-3-2": 65.3,
+            "7-3-9": 119.8,
+            "7-9-1": 221,
+            "7-9-2": 17.8,
+            "7-9-3": 75.9,
+            "9-7-1": 443.9
           },
-          "oddsAt": "2026-11-30T02:14:09.896Z"
+          "oddsAt": "2026-11-30T02:54:12.092Z"
         },
         {
           "no": 5,
@@ -4003,8 +3474,8 @@
               "weight": 55,
               "jockey": "岩田望",
               "trainer": "美浦栗田",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 412,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.417,
               "mark": ""
@@ -4018,8 +3489,8 @@
               "weight": 56,
               "jockey": "Ｃデムーロ",
               "trainer": "栗東高野",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 500,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.409,
               "mark": "△"
@@ -4033,8 +3504,8 @@
               "weight": 56,
               "jockey": "戸崎圭",
               "trainer": "美浦鹿戸",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 464,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.409,
               "mark": "△"
@@ -4048,8 +3519,8 @@
               "weight": 56,
               "jockey": "吉村",
               "trainer": "栗東清水久",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 466,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.409,
               "mark": ""
@@ -4063,8 +3534,8 @@
               "weight": 56,
               "jockey": "津村",
               "trainer": "美浦鈴木慎",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 468,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.397,
               "mark": ""
@@ -4078,8 +3549,8 @@
               "weight": 55,
               "jockey": "ルメール",
               "trainer": "美浦矢嶋",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 452,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.405,
               "mark": "◎"
@@ -4093,8 +3564,8 @@
               "weight": 55,
               "jockey": "丹内",
               "trainer": "美浦室井",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 482,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.405,
               "mark": ""
@@ -4108,8 +3579,8 @@
               "weight": 56,
               "jockey": "大野",
               "trainer": "美浦堀内",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 430,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.397,
               "mark": ""
@@ -4123,8 +3594,8 @@
               "weight": 56,
               "jockey": "ムーア",
               "trainer": "美浦手塚久",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 462,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.397,
               "mark": ""
@@ -4138,8 +3609,8 @@
               "weight": 56,
               "jockey": "坂井",
               "trainer": "栗東矢作",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 476,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.397,
               "mark": "○"
@@ -4153,8 +3624,8 @@
               "weight": 55,
               "jockey": "菊沢",
               "trainer": "美浦菊沢",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 502,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.405,
               "mark": ""
@@ -4168,8 +3639,8 @@
               "weight": 55,
               "jockey": "武豊",
               "trainer": "美浦奥村武",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 434,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.405,
               "mark": "▲"
@@ -4183,8 +3654,8 @@
               "weight": 56,
               "jockey": "横山和",
               "trainer": "美浦嘉藤",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 444,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.385,
               "mark": ""
@@ -4198,8 +3669,8 @@
               "weight": 56,
               "jockey": "木幡巧",
               "trainer": "美浦清水英",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 454,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.385,
               "mark": ""
@@ -4213,8 +3684,8 @@
               "weight": 56,
               "jockey": "柴田大",
               "trainer": "美浦松山",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 448,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.385,
               "mark": ""
@@ -4228,8 +3699,8 @@
               "weight": 55,
               "jockey": "プーシャン",
               "trainer": "美浦田中博",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 488,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.393,
               "mark": "△"
@@ -4243,8 +3714,8 @@
               "weight": 56,
               "jockey": "佐々木",
               "trainer": "美浦矢嶋",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 512,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.385,
               "mark": ""
@@ -4331,7 +3802,7 @@
             },
             "comment": "【人気ベース再構成】◎6番 アルコデラルーナ（1番人気）。\n対抗は○10番 ブルーコメット、▲は12番 ラブリイトーン。\n穴候補は1番 ピクニックデー（人気9位ながらエンジンスコア1位の一発候補）。",
             "basis": "popana",
-            "popAt": "2026-11-30T02:14:09.380Z",
+            "popAt": "2026-11-30T02:54:12.185Z",
             "morning": {
               "honmei": {
                 "num": 1,
@@ -4413,7 +3884,7 @@
               ],
               "comment": "◎1番 ピクニックデー（スコア0.417）。近走は実績なしで評価最上位。\n対抗は○2番 ブルーマーブル、▲は3番 リテラルヴァース。\n穴候補は6番 アルコデラルーナ（スコア5位・近走実績が薄い分の一発候補）。"
             },
-            "changedAt": "2026-11-30T02:14:09.380Z",
+            "changedAt": "2026-11-30T02:54:12.185Z",
             "changeReasons": [
               "popana"
             ]
@@ -4463,7 +3934,7 @@
             "6-12-10": 51.5,
             "6-12-16": 100.4
           },
-          "oddsAt": "2026-11-30T02:14:10.200Z"
+          "oddsAt": "2026-11-30T02:54:12.786Z"
         },
         {
           "no": 6,
@@ -4482,8 +3953,8 @@
               "weight": 55,
               "jockey": "国分恭",
               "trainer": "美浦小笠",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 516,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.4,
               "mark": ""
@@ -4497,8 +3968,8 @@
               "weight": 56,
               "jockey": "斎藤",
               "trainer": "栗東井上",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 518,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.392,
               "mark": "△"
@@ -4512,8 +3983,8 @@
               "weight": 52,
               "jockey": "▲遠藤",
               "trainer": "美浦伊藤伸",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 408,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.424,
               "mark": ""
@@ -4527,8 +3998,8 @@
               "weight": 53,
               "jockey": "▲佐藤",
               "trainer": "美浦佐藤吉",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 490,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.416,
               "mark": ""
@@ -4542,8 +4013,8 @@
               "weight": 55,
               "jockey": "Ｃデムーロ",
               "trainer": "栗東松下",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 492,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.4,
               "mark": "○"
@@ -4557,8 +4028,8 @@
               "weight": 55,
               "jockey": "菊沢",
               "trainer": "美浦小手川",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 454,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.4,
               "mark": "△"
@@ -4572,8 +4043,8 @@
               "weight": 56,
               "jockey": "Ｍデムーロ",
               "trainer": "栗東藤野",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 492,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.392,
               "mark": "◎"
@@ -4587,8 +4058,8 @@
               "weight": 55,
               "jockey": "黛",
               "trainer": "美浦鈴木伸",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 484,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.4,
               "mark": ""
@@ -4602,8 +4073,8 @@
               "weight": 56,
               "jockey": "佐々木",
               "trainer": "美浦秋本",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 488,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.392,
               "mark": "△"
@@ -4617,8 +4088,8 @@
               "weight": 56,
               "jockey": "酒井",
               "trainer": "栗東秋山",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 500,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.392,
               "mark": "▲"
@@ -4632,8 +4103,8 @@
               "weight": 56,
               "jockey": "角田和",
               "trainer": "美浦佐藤吉",
-              "bodyWeight": null,
-              "bodyWeightDiff": null,
+              "bodyWeight": 482,
+              "bodyWeightDiff": 0,
               "pastRuns": [],
               "score": 0.392,
               "mark": ""
@@ -4720,7 +4191,7 @@
             },
             "comment": "【人気ベース再構成】◎7番 イチネンハナグミ（1番人気）。\n対抗は○5番 キャンディデイト、▲は10番 ブリガディア。\n穴候補は1番 イタリアンキッス（人気9位ながらエンジンスコア3位の一発候補）。",
             "basis": "popana",
-            "popAt": "2026-11-30T02:14:10.827Z",
+            "popAt": "2026-11-30T02:54:13.020Z",
             "morning": {
               "honmei": {
                 "num": 3,
@@ -4802,7 +4273,7 @@
               ],
               "comment": "◎3番 キタノメアリー（スコア0.424）。近走は実績なしで評価最上位。\n対抗は○4番 ウォークライ、▲は1番 イタリアンキッス。\n穴候補は6番 ノエルドネージュ（スコア5位・近走実績が薄い分の一発候補）。"
             },
-            "changedAt": "2026-11-30T02:14:10.827Z",
+            "changedAt": "2026-11-30T02:54:13.020Z",
             "changeReasons": [
               "popana"
             ]
@@ -4821,32 +4292,32 @@
             "11": ""
           },
           "odds": {
-            "1-2-5": 236.5,
-            "1-2-7": 186.9,
-            "1-2-10": 329.8,
-            "1-5-7": 91.6,
-            "1-5-10": 242.9,
-            "1-7-10": 150.5,
-            "2-5-7": 12.5,
-            "2-5-10": 22.4,
-            "2-7-10": 13.4,
-            "5-7-10": 9.5
+            "1-2-5": 254.7,
+            "1-2-7": 195.7,
+            "1-2-10": 337.6,
+            "1-5-7": 96.4,
+            "1-5-10": 243.3,
+            "1-7-10": 152.7,
+            "2-5-7": 12.2,
+            "2-5-10": 22.5,
+            "2-7-10": 13.6,
+            "5-7-10": 9
           },
           "oddsTan": {
-            "1-5-7": 1019.1,
-            "1-7-5": 979.6,
-            "5-7-1": 415.2,
-            "7-1-2": 1096.7,
-            "7-1-5": 615.2,
-            "7-1-10": 1133.7,
-            "7-5-1": 350.3,
-            "7-5-2": 40.5,
-            "7-5-10": 34,
-            "7-10-1": 514.7,
-            "7-10-2": 44,
-            "7-10-5": 35.3
+            "1-5-7": 993,
+            "1-7-5": 939.4,
+            "5-7-1": 386.2,
+            "7-1-2": 1130.3,
+            "7-1-5": 601.8,
+            "7-1-10": 1139.6,
+            "7-5-1": 328.6,
+            "7-5-2": 38.5,
+            "7-5-10": 31,
+            "7-10-1": 425.1,
+            "7-10-2": 41.7,
+            "7-10-5": 32.7
           },
-          "oddsAt": "2026-11-30T02:14:11.008Z"
+          "oddsAt": "2026-11-30T02:54:13.514Z"
         },
         {
           "no": 7,
@@ -6402,7 +5873,7 @@
             },
             "comment": "【人気ベース再構成】◎14番 ステラデルークス（1番人気）。\n対抗は○4番 ヘインズポイント、▲は11番 スターエンブレム。\n穴候補は8番 コパノエイダン（人気7位ながらエンジンスコア1位の一発候補）。",
             "basis": "popana",
-            "popAt": "2026-11-30T02:14:11.383Z",
+            "popAt": "2026-11-30T02:54:13.714Z",
             "morning": {
               "honmei": {
                 "num": 8,
@@ -6484,7 +5955,7 @@
               ],
               "comment": "◎8番 コパノエイダン（スコア0.810）。近走は4-4-1-5着で評価最上位。\n対抗は○2番 インディヴァイン、▲は7番 ファイアリービート。\n穴候補は6番 ロスパレドネス（3走前1着（13頭）がありながらスコア6位の一発候補）。"
             },
-            "changedAt": "2026-11-30T02:14:11.383Z",
+            "changedAt": "2026-11-30T02:54:13.714Z",
             "changeReasons": [
               "popana"
             ]
@@ -6533,7 +6004,7 @@
             "8-4-14": 1050.9,
             "8-14-4": 939.2
           },
-          "oddsAt": "2026-11-30T02:14:11.898Z"
+          "oddsAt": "2026-11-30T02:54:14.120Z"
         },
         {
           "no": 8,
@@ -7078,7 +6549,7 @@
                 }
               ],
               "score": 0.486,
-              "mark": "▲"
+              "mark": "○"
             },
             {
               "num": 7,
@@ -7527,7 +6998,7 @@
                 }
               ],
               "score": 0.939,
-              "mark": "○"
+              "mark": "▲"
             },
             {
               "num": 12,
@@ -8010,70 +7481,70 @@
             },
             "sanrenpuku": [
               "6-11-16",
-              "9-11-16",
-              "6-9-16"
+              "6-9-16",
+              "9-11-16"
             ],
             "sanrentan": [
-              "16→11→6",
-              "16→6→11"
+              "16→6→11",
+              "16→11→6"
             ],
             "plans": {
               "teppan": [
-                "11-14-16",
                 "6-14-16",
+                "11-14-16",
                 "9-14-16",
                 "6-11-14"
               ],
               "balance": [
-                "11-14-16",
                 "6-14-16",
+                "11-14-16",
                 "9-14-16",
                 "6-11-14",
                 "6-11-16",
-                "9-11-16",
-                "6-9-16"
+                "6-9-16",
+                "9-11-16"
               ],
               "shoubu": [
-                "11-14-16",
                 "6-14-16",
+                "11-14-16",
                 "9-14-16",
                 "6-11-14",
                 "6-11-16",
-                "9-11-16",
                 "6-9-16",
+                "9-11-16",
                 "6-9-11",
-                "9-11-14",
-                "6-9-14"
+                "6-9-14",
+                "9-11-14"
               ]
             },
             "plansTan": {
               "teppan": [
-                "16→11→14",
-                "16→14→11",
-                "14→16→11",
-                "11→16→14"
+                "16→6→14",
+                "16→14→6",
+                "14→16→6",
+                "6→16→14"
               ],
               "balance": [
-                "16→11→14",
-                "16→14→11",
-                "14→16→11",
-                "11→16→14",
-                "16→11→6",
+                "16→6→14",
+                "16→14→6",
+                "14→16→6",
+                "6→16→14",
                 "16→6→11",
-                "14→11→16"
+                "16→11→6",
+                "14→6→16"
               ],
               "shoubu": [
-                "16→11→14",
-                "16→14→11",
-                "14→16→11",
-                "11→16→14",
-                "16→11→6",
-                "16→6→11",
-                "14→11→16",
-                "16→11→9",
                 "16→6→14",
-                "16→6→9",
                 "16→14→6",
+                "14→16→6",
+                "6→16→14",
+                "16→6→11",
+                "16→11→6",
+                "14→6→16",
+                "16→6→9",
+                "16→11→14",
+                "16→11→9",
+                "16→14→11",
                 "16→14→9"
               ]
             },
@@ -8082,9 +7553,9 @@
               "name": "スーパーガール",
               "reason": "人気7位ながらエンジンスコア4位の一発候補"
             },
-            "comment": "【人気ベース再構成】◎16番 モノポリオ（1番人気）。\n対抗は○11番 レイズレガシー、▲は6番 ペロ。\n穴候補は14番 スーパーガール（人気7位ながらエンジンスコア4位の一発候補）。",
+            "comment": "【人気ベース再構成】◎16番 モノポリオ（1番人気）。\n対抗は○6番 ペロ、▲は11番 レイズレガシー。\n穴候補は14番 スーパーガール（人気7位ながらエンジンスコア4位の一発候補）。",
             "basis": "popana",
-            "popAt": "2026-11-29T21:57:02.090Z",
+            "popAt": "2026-11-30T02:54:14.670Z",
             "morning": {
               "honmei": {
                 "num": 11,
@@ -8166,7 +7637,7 @@
               ],
               "comment": "◎11番 レイズレガシー（スコア0.939）。近走は1-3-3-2着で評価最上位。\n対抗は○10番 アームズレジェンド、▲は15番 リドルトリガー。\n穴候補は12番 キイチムーブメント（2走前1着（12頭）がありながらスコア5位の一発候補）。"
             },
-            "changedAt": "2026-11-29T21:57:02.090Z",
+            "changedAt": "2026-11-30T02:54:14.670Z",
             "changeReasons": [
               "popana"
             ]
@@ -8190,32 +7661,32 @@
             "16": ""
           },
           "odds": {
-            "11-14-16": 22.7,
-            "6-9-11": 205.4,
-            "6-9-14": 146.2,
-            "6-9-16": 39,
-            "6-11-14": 94.8,
-            "6-11-16": 18.4,
-            "6-14-16": 19.3,
-            "9-11-14": 189.9,
-            "9-11-16": 40.6,
-            "9-14-16": 43.3
+            "11-14-16": 22.5,
+            "6-9-11": 150.8,
+            "6-9-14": 141.5,
+            "6-9-16": 32.3,
+            "6-11-14": 102.9,
+            "6-11-16": 18,
+            "6-14-16": 20.8,
+            "9-11-14": 173.8,
+            "9-11-16": 29.6,
+            "9-14-16": 36.2
           },
           "oddsTan": {
-            "11-16-14": 158.4,
-            "14-11-16": 256.7,
-            "14-16-11": 196.1,
-            "16-6-9": 107.7,
-            "16-6-11": 37.4,
-            "16-6-14": 38.9,
-            "16-11-6": 32.7,
-            "16-11-9": 96.2,
-            "16-11-14": 42,
-            "16-14-6": 40.5,
-            "16-14-9": 112.9,
-            "16-14-11": 45.4
+            "14-6-16": 278.6,
+            "14-16-6": 197.2,
+            "16-6-9": 82.7,
+            "16-6-11": 40.9,
+            "16-6-14": 46.9,
+            "16-11-6": 35.9,
+            "16-11-9": 68.7,
+            "16-11-14": 46.3,
+            "16-14-6": 49.6,
+            "16-14-9": 87.4,
+            "16-14-11": 54.3,
+            "6-16-14": 169.8
           },
-          "oddsAt": "2026-11-29T21:57:02.882Z"
+          "oddsAt": "2026-11-30T02:54:15.181Z"
         },
         {
           "no": 9,
@@ -8734,8 +8205,8 @@
             },
             "sanrenpuku": [
               "2-9-13",
-              "2-8-13",
-              "2-8-9"
+              "2-12-13",
+              "2-9-12"
             ],
             "sanrentan": [
               "2→13→9",
@@ -8745,29 +8216,29 @@
               "teppan": [
                 "2-6-13",
                 "2-6-9",
-                "2-6-8",
+                "2-6-12",
                 "6-9-13"
               ],
               "balance": [
                 "2-6-13",
                 "2-6-9",
-                "2-6-8",
+                "2-6-12",
                 "6-9-13",
                 "2-9-13",
-                "2-8-13",
-                "2-8-9"
+                "2-12-13",
+                "2-9-12"
               ],
               "shoubu": [
                 "2-6-13",
                 "2-6-9",
-                "2-6-8",
+                "2-6-12",
                 "6-9-13",
                 "2-9-13",
-                "2-8-13",
-                "2-8-9",
-                "8-9-13",
-                "6-8-13",
-                "6-8-9"
+                "2-12-13",
+                "2-9-12",
+                "9-12-13",
+                "6-12-13",
+                "6-9-12"
               ]
             },
             "plansTan": {
@@ -8794,21 +8265,21 @@
                 "2→13→9",
                 "2→9→13",
                 "6→13→2",
-                "2→13→8",
+                "2→13→12",
                 "2→9→6",
-                "2→9→8",
+                "2→9→12",
                 "2→6→9",
-                "2→6→8"
+                "2→6→12"
               ]
             },
             "ana": {
               "num": 6,
               "name": "アメリカンソウル",
-              "reason": "人気8位ながらエンジンスコア3位の一発候補"
+              "reason": "人気9位ながらエンジンスコア3位の一発候補"
             },
-            "comment": "【人気ベース再構成】◎2番 ベルウッドディープ（1番人気）。\n対抗は○13番 ヴァンクライ、▲は9番 エクラドリオン。\n穴候補は6番 アメリカンソウル（人気8位ながらエンジンスコア3位の一発候補）。",
+            "comment": "【人気ベース再構成】◎2番 ベルウッドディープ（1番人気）。\n対抗は○13番 ヴァンクライ、▲は9番 エクラドリオン。\n穴候補は6番 アメリカンソウル（人気9位ながらエンジンスコア3位の一発候補）。",
             "basis": "popana",
-            "popAt": "2026-11-29T21:57:03.216Z",
+            "popAt": "2026-11-30T02:54:15.266Z",
             "morning": {
               "honmei": {
                 "num": 1,
@@ -8890,7 +8361,7 @@
               ],
               "comment": "◎1番 メモリーブック（スコア1.049）。近走は1着で評価最上位。\n対抗は○2番 ベルウッドディープ、▲は6番 アメリカンソウル。\n穴候補は13番 ヴァンクライ（前走1着（8頭）がありながらスコア5位の一発候補）。"
             },
-            "changedAt": "2026-11-29T21:57:03.216Z",
+            "changedAt": "2026-11-30T02:54:15.266Z",
             "changeReasons": [
               "popana"
             ]
@@ -8911,32 +8382,32 @@
             "13": "△"
           },
           "odds": {
-            "2-6-8": 159.2,
-            "2-6-9": 83.1,
-            "2-6-13": 118.4,
-            "2-8-9": 22.7,
-            "2-8-13": 33.4,
-            "2-9-13": 17.7,
-            "6-8-9": 313.5,
-            "6-8-13": 511.9,
-            "6-9-13": 167.6,
-            "8-9-13": 62.8
+            "2-6-9": 70.6,
+            "2-6-12": 89.8,
+            "2-6-13": 111.4,
+            "2-9-12": 15.5,
+            "2-9-13": 18.3,
+            "2-12-13": 27.9,
+            "6-9-12": 117.7,
+            "6-9-13": 159.5,
+            "6-12-13": 240.3,
+            "9-12-13": 36.9
           },
           "oddsTan": {
-            "13-2-6": 543.6,
-            "2-6-8": 862.1,
-            "2-6-9": 488.6,
-            "2-6-13": 563.9,
-            "2-9-6": 349.8,
-            "2-9-8": 74.7,
-            "2-9-13": 71.9,
-            "2-13-6": 490.6,
-            "2-13-8": 142.8,
-            "2-13-9": 82.8,
-            "6-2-13": 1077.6,
-            "6-13-2": 1160.5
+            "13-2-6": 577.7,
+            "2-6-9": 414.9,
+            "2-6-12": 423.2,
+            "2-6-13": 491.5,
+            "2-9-6": 276.1,
+            "2-9-12": 50.4,
+            "2-9-13": 66.3,
+            "2-13-6": 431.1,
+            "2-13-9": 80.5,
+            "2-13-12": 116.3,
+            "6-2-13": 792.8,
+            "6-13-2": 1037.3
           },
-          "oddsAt": "2026-11-29T21:57:03.484Z"
+          "oddsAt": "2026-11-30T02:54:15.562Z"
         },
         {
           "no": 10,
@@ -9401,7 +8872,7 @@
                 }
               ],
               "score": 0.607,
-              "mark": "○"
+              "mark": "▲"
             },
             {
               "num": 6,
@@ -9568,7 +9039,7 @@
                 }
               ],
               "score": 0.815,
-              "mark": "▲"
+              "mark": "○"
             },
             {
               "num": 8,
@@ -10291,81 +9762,81 @@
             },
             "sanrenpuku": [
               "2-5-7",
-              "2-5-14",
-              "2-7-14"
+              "2-7-14",
+              "2-5-14"
             ],
             "sanrentan": [
-              "2→5→7",
-              "2→7→5"
+              "2→7→5",
+              "2→5→7"
             ],
             "plans": {
               "teppan": [
-                "2-5-8",
                 "2-7-8",
+                "2-5-8",
                 "2-8-14",
                 "5-7-8"
               ],
               "balance": [
-                "2-5-8",
                 "2-7-8",
+                "2-5-8",
                 "2-8-14",
                 "5-7-8",
                 "2-5-7",
-                "2-5-14",
-                "2-7-14"
+                "2-7-14",
+                "2-5-14"
               ],
               "shoubu": [
-                "2-5-8",
                 "2-7-8",
+                "2-5-8",
                 "2-8-14",
                 "5-7-8",
                 "2-5-7",
-                "2-5-14",
                 "2-7-14",
+                "2-5-14",
                 "5-7-14",
-                "5-8-14",
-                "7-8-14"
+                "7-8-14",
+                "5-8-14"
               ]
             },
             "plansTan": {
               "teppan": [
-                "2→5→8",
-                "2→8→5",
-                "8→2→5",
-                "5→2→8"
+                "2→7→8",
+                "2→8→7",
+                "8→2→7",
+                "7→2→8"
               ],
               "balance": [
-                "2→5→8",
-                "2→8→5",
-                "8→2→5",
-                "5→2→8",
-                "2→5→7",
+                "2→7→8",
+                "2→8→7",
+                "8→2→7",
+                "7→2→8",
                 "2→7→5",
-                "8→5→2"
+                "2→5→7",
+                "8→7→2"
               ],
               "shoubu": [
-                "2→5→8",
-                "2→8→5",
-                "8→2→5",
-                "5→2→8",
-                "2→5→7",
-                "2→7→5",
-                "8→5→2",
-                "2→5→14",
                 "2→7→8",
-                "2→7→14",
                 "2→8→7",
+                "8→2→7",
+                "7→2→8",
+                "2→7→5",
+                "2→5→7",
+                "8→7→2",
+                "2→7→14",
+                "2→5→8",
+                "2→5→14",
+                "2→8→5",
                 "2→8→14"
               ]
             },
             "ana": {
               "num": 8,
               "name": "エルフェニックス",
-              "reason": "人気8位ながらエンジンスコア1位の一発候補"
+              "reason": "人気9位ながらエンジンスコア1位の一発候補"
             },
-            "comment": "【人気ベース再構成】◎2番 サマーマッドネス（1番人気）。\n対抗は○5番 パイシャオピン、▲は7番 テイエムキハク。\n穴候補は8番 エルフェニックス（人気8位ながらエンジンスコア1位の一発候補）。",
+            "comment": "【人気ベース再構成】◎2番 サマーマッドネス（1番人気）。\n対抗は○7番 テイエムキハク、▲は5番 パイシャオピン。\n穴候補は8番 エルフェニックス（人気9位ながらエンジンスコア1位の一発候補）。",
             "basis": "popana",
-            "popAt": "2026-11-29T21:57:03.864Z",
+            "popAt": "2026-11-30T02:54:16.110Z",
             "morning": {
               "honmei": {
                 "num": 8,
@@ -10447,7 +9918,7 @@
               ],
               "comment": "◎8番 エルフェニックス（スコア1.046）。近走は1-1-1-1着で評価最上位。\n対抗は○13番 ハッコウイチウ、▲は12番 ロケットパンチ。\n穴候補は7番 テイエムキハク（2走前1着（7頭）がありながらスコア5位の一発候補）。"
             },
-            "changedAt": "2026-11-29T21:57:03.864Z",
+            "changedAt": "2026-11-30T02:54:16.110Z",
             "changeReasons": [
               "popana"
             ]
@@ -10470,32 +9941,32 @@
             "15": ""
           },
           "odds": {
-            "2-5-7": 19.4,
-            "2-5-8": 94.7,
-            "2-5-14": 11.8,
-            "2-7-8": 204.9,
-            "2-7-14": 27.8,
-            "2-8-14": 135.5,
-            "5-7-8": 374.5,
-            "5-7-14": 40.2,
-            "5-8-14": 187.5,
-            "7-8-14": 436.7
+            "2-5-7": 17.9,
+            "2-5-8": 92.4,
+            "2-5-14": 12.4,
+            "2-7-8": 200.9,
+            "2-7-14": 27,
+            "2-8-14": 152.9,
+            "5-7-8": 369.6,
+            "5-7-14": 39.6,
+            "5-8-14": 199.7,
+            "7-8-14": 467.5
           },
           "oddsTan": {
-            "2-5-7": 64.7,
-            "2-5-8": 311.2,
-            "2-5-14": 37.6,
-            "2-7-5": 82.3,
-            "2-7-8": 741,
-            "2-7-14": 122.1,
-            "2-8-5": 569.1,
-            "2-8-7": 1241,
-            "2-8-14": 895.7,
-            "5-2-8": 393.1,
-            "8-2-5": 911.5,
-            "8-5-2": 962.6
+            "2-5-7": 58,
+            "2-5-8": 291.1,
+            "2-5-14": 37.8,
+            "2-7-5": 81.4,
+            "2-7-8": 714.2,
+            "2-7-14": 110.2,
+            "2-8-5": 577.4,
+            "2-8-7": 1127.9,
+            "2-8-14": 840.6,
+            "7-2-8": 820.8,
+            "8-2-7": 1713.4,
+            "8-7-2": 2255.8
           },
-          "oddsAt": "2026-11-29T21:57:04.331Z"
+          "oddsAt": "2026-11-30T02:54:16.505Z"
         },
         {
           "no": 11,
@@ -11548,7 +11019,7 @@
                 }
               ],
               "score": 0.665,
-              "mark": ""
+              "mark": "△"
             },
             {
               "num": 13,
@@ -11921,7 +11392,7 @@
                 }
               ],
               "score": 0.701,
-              "mark": "△"
+              "mark": ""
             }
           ],
           "prediction": {
@@ -12005,7 +11476,7 @@
             },
             "comment": "【人気ベース再構成】◎3番 オンザムービー（1番人気）。\n対抗は○4番 ザーフィル、▲は1番 ヴァンドーム。\n穴候補は5番 ジュワネング（人気9位ながらエンジンスコア3位の一発候補）。",
             "basis": "popana",
-            "popAt": "2026-11-29T21:57:04.451Z",
+            "popAt": "2026-11-30T02:54:16.497Z",
             "morning": {
               "honmei": {
                 "num": 3,
@@ -12087,7 +11558,7 @@
               ],
               "comment": "◎3番 オンザムービー（スコア1.040）。近走は1-1-1-4着で評価最上位。\n対抗は○4番 ザーフィル、▲は5番 ジュワネング。\n穴候補は9番 コスモストーム（3走前2着（12頭）・勝ち馬と0秒差の接戦がありながらスコア5位の一発候補）。"
             },
-            "changedAt": "2026-11-29T21:57:04.451Z",
+            "changedAt": "2026-11-30T02:54:16.497Z",
             "changeReasons": [
               "popana"
             ]
@@ -12111,32 +11582,32 @@
             "16": ""
           },
           "odds": {
-            "1-3-4": 15,
-            "1-3-5": 115.3,
-            "1-3-8": 27.3,
-            "1-4-5": 199,
-            "1-4-8": 44.3,
-            "1-5-8": 334.7,
-            "3-4-5": 53.3,
-            "3-4-8": 14.2,
-            "3-5-8": 110.6,
-            "4-5-8": 133.8
+            "1-3-4": 14.1,
+            "1-3-5": 100.5,
+            "1-3-8": 29.4,
+            "1-4-5": 163.1,
+            "1-4-8": 44.2,
+            "1-5-8": 334.2,
+            "3-4-5": 45.4,
+            "3-4-8": 14.5,
+            "3-5-8": 112.4,
+            "4-5-8": 126.2
           },
           "oddsTan": {
-            "3-1-4": 47.1,
-            "3-1-5": 398.7,
-            "3-1-8": 99.5,
-            "3-4-1": 35.6,
-            "3-4-5": 166.2,
-            "3-4-8": 42,
-            "3-5-1": 531.3,
-            "3-5-4": 298.9,
-            "3-5-8": 565,
-            "4-3-5": 224,
-            "5-3-4": 498.1,
-            "5-4-3": 537.4
+            "3-1-4": 50.5,
+            "3-1-5": 310.2,
+            "3-1-8": 108.2,
+            "3-4-1": 34.5,
+            "3-4-5": 143.7,
+            "3-4-8": 42.9,
+            "3-5-1": 442,
+            "3-5-4": 248.9,
+            "3-5-8": 511,
+            "4-3-5": 181.9,
+            "5-3-4": 428.7,
+            "5-4-3": 446.7
           },
-          "oddsAt": "2026-11-29T21:57:04.770Z"
+          "oddsAt": "2026-11-30T02:54:17.132Z"
         },
         {
           "no": 12,
@@ -12403,7 +11874,7 @@
                 }
               ],
               "score": 0.972,
-              "mark": "◎"
+              "mark": "○"
             },
             {
               "num": 4,
@@ -12865,7 +12336,7 @@
                 }
               ],
               "score": 0.757,
-              "mark": "○"
+              "mark": "◎"
             },
             {
               "num": 9,
@@ -13717,86 +13188,86 @@
           ],
           "prediction": {
             "honmei": {
-              "num": 3,
-              "name": "ワディアルリヤハ"
+              "num": 8,
+              "name": "ペールノエル"
             },
             "sanrenpuku": [
               "2-3-8",
               "3-8-17",
-              "2-3-17"
+              "2-8-17"
             ],
             "sanrentan": [
-              "3→8→2",
-              "3→2→8"
+              "8→3→2",
+              "8→2→3"
             ],
             "plans": {
               "teppan": [
                 "3-8-12",
-                "2-3-12",
-                "3-12-17",
-                "2-8-12"
+                "2-8-12",
+                "8-12-17",
+                "2-3-12"
               ],
               "balance": [
                 "3-8-12",
-                "2-3-12",
-                "3-12-17",
                 "2-8-12",
+                "8-12-17",
+                "2-3-12",
                 "2-3-8",
                 "3-8-17",
-                "2-3-17"
+                "2-8-17"
               ],
               "shoubu": [
                 "3-8-12",
-                "2-3-12",
-                "3-12-17",
                 "2-8-12",
+                "8-12-17",
+                "2-3-12",
                 "2-3-8",
                 "3-8-17",
-                "2-3-17",
                 "2-8-17",
-                "8-12-17",
+                "2-3-17",
+                "3-12-17",
                 "2-12-17"
               ]
             },
             "plansTan": {
               "teppan": [
-                "3→8→12",
-                "3→12→8",
-                "12→3→8",
-                "8→3→12"
+                "8→3→12",
+                "8→12→3",
+                "12→8→3",
+                "3→8→12"
               ],
               "balance": [
-                "3→8→12",
-                "3→12→8",
-                "12→3→8",
                 "8→3→12",
-                "3→8→2",
-                "3→2→8",
-                "12→8→3"
+                "8→12→3",
+                "12→8→3",
+                "3→8→12",
+                "8→3→2",
+                "8→2→3",
+                "12→3→8"
               ],
               "shoubu": [
-                "3→8→12",
-                "3→12→8",
-                "12→3→8",
                 "8→3→12",
-                "3→8→2",
-                "3→2→8",
+                "8→12→3",
                 "12→8→3",
-                "3→8→17",
-                "3→2→12",
-                "3→2→17",
-                "3→12→2",
-                "3→12→17"
+                "3→8→12",
+                "8→3→2",
+                "8→2→3",
+                "12→3→8",
+                "8→3→17",
+                "8→2→12",
+                "8→2→17",
+                "8→12→2",
+                "8→12→17"
               ]
             },
             "ana": {
               "num": 12,
               "name": "カズノダイジョウ",
-              "reason": "人気6位ながらエンジンスコア3位の一発候補"
+              "reason": "人気5位ながらエンジンスコア3位の一発候補"
             },
-            "comment": "【人気ベース再構成】◎3番 ワディアルリヤハ（1番人気）。\n対抗は○8番 ペールノエル、▲は2番 ヤマニンアレシス。\n穴候補は12番 カズノダイジョウ（人気6位ながらエンジンスコア3位の一発候補）。",
+            "comment": "【人気ベース再構成】◎8番 ペールノエル（1番人気）。\n対抗は○3番 ワディアルリヤハ、▲は2番 ヤマニンアレシス。\n穴候補は12番 カズノダイジョウ（人気5位ながらエンジンスコア3位の一発候補）。",
             "basis": "popana",
-            "popAt": "2026-11-29T21:57:05.614Z",
+            "popAt": "2026-11-30T02:54:17.441Z",
             "morning": {
               "honmei": {
                 "num": 13,
@@ -13878,7 +13349,7 @@
               ],
               "comment": "◎13番 ホウオウギンガ（スコア1.046）。近走は1着で評価最上位。\n対抗は○3番 ワディアルリヤハ、▲は12番 カズノダイジョウ。\n穴候補は17番 テキサスツイスター（前走1着（9頭）がありながらスコア5位の一発候補）。"
             },
-            "changedAt": "2026-11-29T21:57:05.614Z",
+            "changedAt": "2026-11-30T02:54:17.441Z",
             "changeReasons": [
               "popana"
             ]
@@ -13904,32 +13375,32 @@
             "18": ""
           },
           "odds": {
-            "2-3-8": 13.5,
-            "2-3-12": 39.4,
-            "2-3-17": 74.8,
-            "2-8-12": 78.9,
-            "2-8-17": 165.1,
-            "2-12-17": 559.6,
-            "3-8-12": 50,
-            "3-8-17": 74.5,
-            "3-12-17": 271.8,
-            "8-12-17": 419.1
+            "2-3-8": 13.3,
+            "2-3-12": 37.2,
+            "2-3-17": 81.7,
+            "2-8-12": 72.6,
+            "2-8-17": 159.3,
+            "2-12-17": 415.4,
+            "3-8-12": 43.8,
+            "3-8-17": 75.7,
+            "3-12-17": 243.7,
+            "8-12-17": 290.4
           },
           "oddsTan": {
-            "12-3-8": 445.1,
-            "12-8-3": 429.9,
-            "3-2-8": 39.6,
-            "3-2-12": 145.2,
-            "3-2-17": 270.3,
-            "3-8-2": 46.1,
-            "3-8-12": 192.8,
-            "3-8-17": 287.1,
-            "3-12-2": 217.6,
-            "3-12-8": 277.1,
-            "3-12-17": 1259.1,
-            "8-3-12": 228.9
+            "12-3-8": 409.6,
+            "12-8-3": 422.7,
+            "3-8-12": 177.9,
+            "8-2-3": 69.9,
+            "8-2-12": 278.3,
+            "8-2-17": 689.8,
+            "8-3-2": 64.7,
+            "8-3-12": 196.2,
+            "8-3-17": 367.7,
+            "8-12-2": 401.1,
+            "8-12-3": 290.5,
+            "8-12-17": 1393.4
           },
-          "oddsAt": "2026-11-29T21:57:06.807Z"
+          "oddsAt": "2026-11-30T02:54:17.783Z"
         }
       ]
     }
@@ -13937,8 +13408,8 @@
   "quality": {
     "errors": [],
     "warnings": 0,
-    "checkedAt": "2026-11-29T21:56:56.416Z"
+    "checkedAt": "2026-11-30T02:54:11.733Z"
   },
   "resultsUpdatedAt": "2026-11-30T02:14:07.697Z",
-  "oddsUpdatedAt": "2026-11-30T02:14:12.697Z"
+  "oddsUpdatedAt": "2026-11-30T02:54:18.583Z"
 }

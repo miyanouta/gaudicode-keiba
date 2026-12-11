@@ -153192,8 +153192,8 @@
   },
   "2021101624": {
    "name": "キャンドルマス",
-   "sire": null,
-   "damsire": null,
+   "sire": "Pyro ()",
+   "damsire": "Admire Moon",
    "fetchedAt": "2026-11-20T01:35:39.293Z",
    "runs": [
     {
@@ -153658,7 +153658,12 @@
      "margin": 4.3,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a01176a",
+   "dam": "Apt",
+   "damId": "2014102205",
+   "damsireId": "2003102991",
+   "pedAt": "2026-12-11T04:20:35.546Z"
   },
   "2021101650": {
    "name": "サリュエ",
@@ -203089,8 +203094,8 @@
   },
   "2021104945": {
    "name": "ポンピエ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Red Falx",
+   "damsire": "Symboli Kris S",
    "fetchedAt": "2026-11-20T01:37:05.173Z",
    "runs": [
     {
@@ -203645,7 +203650,12 @@
      "margin": 0.4,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2011104416",
+   "dam": "Ultimate Love",
+   "damId": "2009105790",
+   "damsireId": "1999110099",
+   "pedAt": "2026-12-11T04:20:43.320Z"
   },
   "2021104948": {
    "name": "キーパフォーマー",
@@ -277354,8 +277364,8 @@
   },
   "2022101445": {
    "name": "マテンロウカナロア",
-   "sire": null,
-   "damsire": null,
+   "sire": "Lord Kanaloa",
+   "damsire": "Roi Normand",
    "fetchedAt": "2026-11-20T01:40:17.603Z",
    "runs": [
     {
@@ -277635,7 +277645,12 @@
      "margin": 0.7,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2008103552",
+   "dam": "Here to Win ()",
+   "damId": "000a012504",
+   "damsireId": "000a0123ec",
+   "pedAt": "2026-12-11T04:20:51.795Z"
   },
   "2022101448": {
    "name": "グローリーリンク",
@@ -294883,8 +294898,8 @@
   },
   "2022102573": {
    "name": "メイショウアイル",
-   "sire": null,
-   "damsire": null,
+   "sire": "Mikki Isle",
+   "damsire": "Agnes Digital",
    "fetchedAt": "2026-11-20T01:34:38.228Z",
    "runs": [
     {
@@ -295281,7 +295296,12 @@
      "margin": 4.9,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2011103916",
+   "dam": "Meisho Suzanna",
+   "damId": "2009105230",
+   "damsireId": "1997110025",
+   "pedAt": "2026-12-11T04:21:07.102Z"
   },
   "2022102574": {
    "name": "メイショウドライブ",
@@ -309755,8 +309775,8 @@
   },
   "2022103278": {
    "name": "ホウオウタイタン",
-   "sire": null,
-   "damsire": null,
+   "sire": "Kizuna",
+   "damsire": "Bernstein",
    "fetchedAt": "2026-11-20T01:34:36.035Z",
    "runs": [
     {
@@ -310018,7 +310038,12 @@
      "margin": 0.9,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2010105827",
+   "dam": "Renee's Titan ()",
+   "damId": "000a014e82",
+   "damsireId": "000a010bae",
+   "pedAt": "2026-12-11T04:21:00.820Z"
   },
   "2022103288": {
    "name": "ヤコブセン",
@@ -310776,8 +310801,8 @@
   },
   "2022103306": {
    "name": "ワイドデコラシオン",
-   "sire": null,
-   "damsire": null,
+   "sire": "Mikki Isle",
+   "damsire": "Medicean",
    "fetchedAt": "2026-11-20T01:35:22.878Z",
    "runs": [
     {
@@ -311047,7 +311072,12 @@
      "margin": 2.1,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2011103916",
+   "dam": "Lune de Sable ()",
+   "damId": "000a01386a",
+   "damsireId": "000a010a19",
+   "pedAt": "2026-12-11T04:20:31.661Z"
   },
   "2022103307": {
    "name": "サンライズジュピタ",
@@ -383918,8 +383948,8 @@
   },
   "2022106633": {
    "name": "バルナバ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Harbinger ()",
+   "damsire": "Manhattan Cafe",
    "fetchedAt": "2026-11-20T01:39:33.342Z",
    "runs": [
     {
@@ -384250,7 +384280,12 @@
      "margin": 2.8,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a011996",
+   "dam": "Climbing Rose",
+   "damId": "2012100611",
+   "damsireId": "1998101554",
+   "pedAt": "2026-12-11T04:21:14.385Z"
   },
   "2022106639": {
    "name": "モーニングマジック",
@@ -409718,8 +409753,8 @@
   },
   "2023100955": {
    "name": "ソニックブレイカー",
-   "sire": null,
-   "damsire": null,
+   "sire": "Maurice",
+   "damsire": "Sakura Bakushin O",
    "fetchedAt": "2026-11-20T01:38:54.747Z",
    "runs": [
     {
@@ -409902,7 +409937,12 @@
      "margin": 0.4,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2011100655",
+   "dam": "Bartram Garden",
+   "damId": "2009102481",
+   "damsireId": "1989108341",
+   "pedAt": "2026-12-11T04:20:21.919Z"
   },
   "2023100964": {
    "name": "エアトベーレ",
@@ -425433,8 +425473,8 @@
   },
   "2023102580": {
    "name": "マーチンゲール",
-   "sire": null,
-   "damsire": null,
+   "sire": "Sinister Minister ()",
+   "damsire": "South Vigorous",
    "fetchedAt": "2026-11-20T01:32:32.942Z",
    "runs": [
     {
@@ -425569,7 +425609,12 @@
      "margin": 0.9,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a011099",
+   "dam": "Yesenia",
+   "damId": "2018103725",
+   "damsireId": "1996110138",
+   "pedAt": "2026-12-11T04:21:17.269Z"
   },
   "2023102581": {
    "name": "サラサチャチャチャ",
@@ -426763,8 +426808,8 @@
   },
   "2023102674": {
    "name": "コウソクルリアン",
-   "sire": null,
-   "damsire": null,
+   "sire": "Satono Diamond",
+   "damsire": "Street Sense ()",
    "fetchedAt": "2026-11-20T01:35:33.811Z",
    "runs": [
     {
@@ -427016,7 +427061,12 @@
      "margin": 3,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2013106101",
+   "dam": "Fashion Street ()",
+   "damId": "000a015976",
+   "damsireId": "000a0113a2",
+   "pedAt": "2026-12-11T04:20:16.775Z"
   },
   "2023102695": {
    "name": "ギオンバヤシ",
@@ -451803,8 +451853,8 @@
   },
   "2023104358": {
    "name": "ヤマニンフェイエル",
-   "sire": null,
-   "damsire": null,
+   "sire": "Fierement",
+   "damsire": "French Deputy ()",
    "fetchedAt": "2026-11-20T01:39:59.078Z",
    "runs": [
     {
@@ -451987,7 +452037,12 @@
      "margin": 0.5,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2015105075",
+   "dam": "Yamanin Attachant",
+   "damId": "2011105062",
+   "damsireId": "000a00013a",
+   "pedAt": "2026-12-11T04:20:48.139Z"
   },
   "2023104359": {
    "name": "ヤマニンリンキング",
@@ -458463,8 +458518,8 @@
   },
   "2023104875": {
    "name": "ダブルチャレンジ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Shanghai Bobby ()",
+   "damsire": "Kizuna",
    "fetchedAt": "2026-11-20T01:40:09.937Z",
    "runs": [
     {
@@ -458726,7 +458781,12 @@
      "margin": 1.9,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a0127e4",
+   "dam": "Peptide Sakura",
+   "damId": "2017105994",
+   "damsireId": "2010105827",
+   "pedAt": "2026-12-11T04:20:56.286Z"
   },
   "2023104991": {
    "name": "ヘルモソブレード",
@@ -463066,8 +463126,8 @@
   },
   "2023105272": {
    "name": "ショコラプリン",
-   "sire": null,
-   "damsire": null,
+   "sire": "Chrysoberyl",
+   "damsire": "Harlan's Holiday",
    "fetchedAt": "2026-11-20T01:32:25.376Z",
    "runs": [
     {
@@ -463244,7 +463304,12 @@
      "margin": 0.3,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2016104458",
+   "dam": "Esmeraldina",
+   "damId": "2011110078",
+   "damsireId": "000a010cdf",
+   "pedAt": "2026-12-11T04:20:28.126Z"
   },
   "2023105273": {
    "name": "フォーゲル",
@@ -495172,8 +495237,8 @@
   },
   "2024100007": {
    "name": "ジャヤ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Danon Smash",
+   "damsire": "Deep Impact",
    "fetchedAt": "2026-11-20T01:31:02.002Z",
    "runs": [
     {
@@ -495196,7 +495261,12 @@
      "margin": 1,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2015102377",
+   "dam": "Mohammadi",
+   "damId": "2015106369",
+   "damsireId": "2002100816",
+   "pedAt": "2026-12-11T04:20:58.873Z"
   },
   "2024100009": {
    "name": "クリコキアナ",
@@ -500846,8 +500916,8 @@
   },
   "2024101174": {
    "name": "タナコクシテンホウ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Al Ain",
+   "damsire": "Grass Wonder",
    "fetchedAt": "2026-11-20T01:33:13.512Z",
    "runs": [
     {
@@ -500952,7 +501022,12 @@
      "margin": 2,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2014106046",
+   "dam": "M O Venus",
+   "damId": "2014102594",
+   "damsireId": "1995108676",
+   "pedAt": "2026-12-11T04:20:24.074Z"
   },
   "2024101199": {
    "name": "パロディ",
@@ -517484,8 +517559,8 @@
   },
   "2024104637": {
    "name": "ウスズミザクラ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Mind Your Biscuits ()",
+   "damsire": "Rulership",
    "fetchedAt": "2026-11-20T01:35:10.081Z",
    "runs": [
     {
@@ -517572,7 +517647,12 @@
      "margin": 1.9,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a01392e",
+   "dam": "Court Gossip",
+   "damId": "2018100686",
+   "damsireId": "2007103143",
+   "pedAt": "2026-12-11T04:20:14.109Z"
   },
   "2024104645": {
    "name": "キャンディメモリー",
@@ -526757,8 +526837,8 @@
   },
   "2024106185": {
    "name": "エボニーウイング",
-   "sire": null,
-   "damsire": null,
+   "sire": "Mikki Isle",
+   "damsire": "Hawk Wing",
    "fetchedAt": "2026-11-20T01:30:37.359Z",
    "runs": [
     {
@@ -526825,7 +526905,12 @@
      "margin": 3.2,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2011103916",
+   "dam": "Wing Stealth ()",
+   "damId": "000a012f88",
+   "damsireId": "000a010d4d",
+   "pedAt": "2026-12-11T04:20:38.031Z"
   },
   "2024106186": {
    "name": "クオーレサンライズ",
@@ -529906,8 +529991,8 @@
   },
   "2024106622": {
    "name": "スタニスラス",
-   "sire": null,
-   "damsire": null,
+   "sire": "Kitasan Black",
+   "damsire": "Orfevre",
    "fetchedAt": "2026-11-20T01:30:32.187Z",
    "runs": [
     {
@@ -529932,7 +530017,12 @@
      "margin": 0.4,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2012102013",
+   "dam": "Marche Lorraine",
+   "damId": "2016104426",
+   "damsireId": "2008102636",
+   "pedAt": "2026-12-11T04:20:26.036Z"
   },
   "2024106624": {
    "name": "ジャンゴッド",

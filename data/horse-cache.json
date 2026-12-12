@@ -38162,8 +38162,8 @@
   },
   "2019103885": {
    "name": "キントリヒ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Gold Ship",
+   "damsire": "Boston Harbor ()",
    "fetchedAt": "2026-11-20T01:33:39.179Z",
    "runs": [
     {
@@ -38908,7 +38908,12 @@
      "margin": 1.6,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2009102739",
+   "dam": "Developpe",
+   "damId": "2005103632",
+   "damsireId": "000a00007c",
+   "pedAt": "2026-12-12T04:11:19.398Z"
   },
   "2019103908": {
    "name": "メイクアリープ",
@@ -112846,8 +112851,8 @@
   },
   "2020105633": {
    "name": "リビアングラス",
-   "sire": null,
-   "damsire": null,
+   "sire": "Kizuna",
+   "damsire": "Curlin ()",
    "fetchedAt": "2026-11-20T01:34:20.339Z",
    "runs": [
     {
@@ -113410,7 +113415,12 @@
      "margin": 0.5,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2010105827",
+   "dam": "Dilga",
+   "damId": "2011110025",
+   "damsireId": "000a011734",
+   "pedAt": "2026-12-12T04:10:36.205Z"
   },
   "2020105796": {
    "name": "ペリプルス",
@@ -215273,8 +215283,8 @@
   },
   "2021105438": {
    "name": "スピードリッチ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Drefong ()",
+   "damsire": "Heart's Cry",
    "fetchedAt": "2026-11-20T01:33:50.460Z",
    "runs": [
     {
@@ -215794,7 +215804,12 @@
      "margin": 0,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a013b82",
+   "dam": "Ever Charmant",
+   "damId": "2012104891",
+   "damsireId": "2001103038",
+   "pedAt": "2026-12-12T04:11:21.631Z"
   },
   "2021105453": {
    "name": "エラン",
@@ -226062,8 +226077,8 @@
   },
   "2021105739": {
    "name": "オリーボーレン",
-   "sire": null,
-   "damsire": null,
+   "sire": "New Year's Day",
+   "damsire": "Kurofune",
    "fetchedAt": "2026-11-20T01:38:09.445Z",
    "runs": [
     {
@@ -226548,7 +226563,12 @@
      "margin": 0.8,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a014589",
+   "dam": "Blanc Manger",
+   "damId": "2010104146",
+   "damsireId": "1998110135",
+   "pedAt": "2026-12-12T04:11:55.403Z"
   },
   "2021105744": {
    "name": "シュトラウス",
@@ -264192,8 +264212,8 @@
   },
   "2022100394": {
    "name": "メリークリスマス",
-   "sire": null,
-   "damsire": null,
+   "sire": "Le Vent Se Leve",
+   "damsire": "Special Week",
    "fetchedAt": "2026-11-20T01:33:58.296Z",
    "runs": [
     {
@@ -264460,7 +264480,12 @@
      "margin": -0.1,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2015104189",
+   "dam": "Rose Quarz",
+   "damId": "2011103785",
+   "damsireId": "1995103211",
+   "pedAt": "2026-12-12T04:10:32.716Z"
   },
   "2022100403": {
    "name": "ウォーターガーベラ",
@@ -277855,8 +277880,8 @@
   },
   "2022101462": {
    "name": "クラインシュミット",
-   "sire": null,
-   "damsire": null,
+   "sire": "California Chrome ()",
+   "damsire": "Wild Rush ()",
    "fetchedAt": "2026-11-20T01:35:20.968Z",
    "runs": [
     {
@@ -278094,7 +278119,12 @@
      "margin": 1.2,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a012602",
+   "dam": "Rinne",
+   "damId": "2013100383",
+   "damsireId": "000a0003a1",
+   "pedAt": "2026-12-12T04:11:34.117Z"
   },
   "2022101520": {
    "name": "ステートオブロック",
@@ -291690,8 +291720,8 @@
   },
   "2022102387": {
    "name": "プレミアブルー",
-   "sire": null,
-   "damsire": null,
+   "sire": "Tosen Ra",
+   "damsire": "Mayano Top Gun",
    "fetchedAt": "2026-11-20T01:36:19.517Z",
    "runs": [
     {
@@ -291985,7 +292015,12 @@
      "margin": 1,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2008102985",
+   "dam": "Nike Amour",
+   "damId": "2004104672",
+   "damsireId": "1992102988",
+   "pedAt": "2026-12-12T04:10:22.870Z"
   },
   "2022102388": {
    "name": "ヒミノエトワール",
@@ -305627,8 +305662,8 @@
   },
   "2022103078": {
    "name": "ナムラモモ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Danon Legend",
+   "damsire": "Johannesburg ()",
    "fetchedAt": "2026-11-20T01:39:22.387Z",
    "runs": [
     {
@@ -305831,7 +305866,12 @@
      "margin": 1.3,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2010110102",
+   "dam": "Namura Strawberry",
+   "damId": "2015106076",
+   "damsireId": "000a0103b9",
+   "pedAt": "2026-12-12T04:11:14.405Z"
   },
   "2022103123": {
    "name": "オリビアサンライズ",
@@ -308931,8 +308971,8 @@
   },
   "2022103249": {
    "name": "メイショウアボット",
-   "sire": null,
-   "damsire": null,
+   "sire": "Drefong ()",
+   "damsire": "Rulership",
    "fetchedAt": "2026-11-20T01:37:19.413Z",
    "runs": [
     {
@@ -309104,7 +309144,12 @@
      "margin": 3.2,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a013b82",
+   "dam": "Meisho Azteca",
+   "damId": "2016102193",
+   "damsireId": "2007103143",
+   "pedAt": "2026-12-12T04:11:38.630Z"
   },
   "2022103255": {
    "name": "メイショウソウセキ",
@@ -317128,8 +317173,8 @@
   },
   "2022103614": {
    "name": "ヒルノハンブルク",
-   "sire": null,
-   "damsire": null,
+   "sire": "Nadal ()",
+   "damsire": "Stay Gold",
    "fetchedAt": "2026-11-20T01:33:54.693Z",
    "runs": [
     {
@@ -317436,7 +317481,12 @@
      "margin": -0.2,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a016e99",
+   "dam": "Glint of Light",
+   "damId": "2013105769",
+   "damsireId": "1994108729",
+   "pedAt": "2026-12-12T04:10:42.368Z"
   },
   "2022103619": {
    "name": "タマモジャスミン",
@@ -323678,8 +323728,8 @@
   },
   "2022103924": {
    "name": "ショウナンラリー",
-   "sire": null,
-   "damsire": null,
+   "sire": "Nadal ()",
+   "damsire": "Heart's Cry",
    "fetchedAt": "2026-11-20T01:38:56.620Z",
    "runs": [
     {
@@ -324064,7 +324114,12 @@
      "margin": 1.8,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a016e99",
+   "dam": "Shonan Raimu",
+   "damId": "2012101683",
+   "damsireId": "2001103038",
+   "pedAt": "2026-12-12T04:11:08.693Z"
   },
   "2022103986": {
    "name": "タイセイデクスター",
@@ -325772,8 +325827,8 @@
   },
   "2022104187": {
    "name": "ムーンストラック",
-   "sire": null,
-   "damsire": null,
+   "sire": "Cheval Grand",
+   "damsire": "Desert Prince",
    "fetchedAt": "2026-11-20T01:38:23.922Z",
    "runs": [
     {
@@ -326302,7 +326357,12 @@
      "margin": 3,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2012104759",
+   "dam": "Rinterval ()",
+   "damId": "000a01250b",
+   "damsireId": "000a0022c1",
+   "pedAt": "2026-12-12T04:12:01.606Z"
   },
   "2022104197": {
    "name": "カウンターセブン",
@@ -352797,8 +352857,8 @@
   },
   "2022105182": {
    "name": "メリザンド",
-   "sire": null,
-   "damsire": null,
+   "sire": "Satono Diamond",
+   "damsire": "Symboli Kris S",
    "fetchedAt": "2026-11-20T01:38:53.047Z",
    "runs": [
     {
@@ -353019,7 +353079,12 @@
      "margin": 0.6,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2013106101",
+   "dam": "Rosalind",
+   "damId": "2011103895",
+   "damsireId": "1999110099",
+   "pedAt": "2026-12-12T04:10:49.933Z"
   },
   "2022105184": {
    "name": "ライネリーベ",
@@ -413780,8 +413845,8 @@
   },
   "2023101405": {
    "name": "カクウチ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Admire Mars",
+   "damsire": "French Deputy ()",
    "fetchedAt": "2026-11-20T01:34:26.469Z",
    "runs": [
     {
@@ -413989,7 +414054,12 @@
      "margin": 1.1,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2016104422",
+   "dam": "Tokai Fine",
+   "damId": "2004106738",
+   "damsireId": "000a00013a",
+   "pedAt": "2026-12-12T04:10:28.393Z"
   },
   "2023101452": {
    "name": "スマートジュリアス",
@@ -419716,8 +419786,8 @@
   },
   "2023102007": {
    "name": "ゼファーテソーロ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Mozu Ascot",
+   "damsire": "Daiwa Major",
    "fetchedAt": "2026-11-20T01:39:18.990Z",
    "runs": [
     {
@@ -419860,7 +419930,12 @@
      "margin": 0.2,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2014110031",
+   "dam": "Lucky Penny",
+   "damId": "2013100722",
+   "damsireId": "2001103114",
+   "pedAt": "2026-12-12T04:11:11.490Z"
   },
   "2023102039": {
    "name": "メイショウハチコウ",
@@ -420294,8 +420369,8 @@
   },
   "2023102125": {
    "name": "サッポロイクコ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Saxon Warrior ()",
+   "damsire": "Showcasing",
    "fetchedAt": "2026-11-20T01:37:57.049Z",
    "runs": [
     {
@@ -420358,7 +420433,12 @@
      "margin": 1,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2015100991",
+   "dam": "Flamenco ()",
+   "damId": "000a01d675",
+   "damsireId": "000a013495",
+   "pedAt": "2026-12-12T04:11:58.877Z"
   },
   "2023102145": {
    "name": "ホーリーステップ",
@@ -423044,8 +423124,8 @@
   },
   "2023102354": {
    "name": "エタンセル",
-   "sire": null,
-   "damsire": null,
+   "sire": "Bricks and Mortar ()",
+   "damsire": "Deep Impact",
    "fetchedAt": "2026-11-20T01:38:38.228Z",
    "runs": [
     {
@@ -423222,7 +423302,12 @@
      "margin": 0.3,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a014377",
+   "dam": "Un Ange Passe",
+   "damId": "2009106099",
+   "damsireId": "2002100816",
+   "pedAt": "2026-12-12T04:11:50.557Z"
   },
   "2023102364": {
    "name": "サムシングニュー",
@@ -426588,8 +426673,8 @@
   },
   "2023102669": {
    "name": "ワダツミ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Seiun Kosei",
+   "damsire": "Sadler's Wells ()",
    "fetchedAt": "2026-11-20T01:38:04.112Z",
    "runs": [
     {
@@ -426804,7 +426889,12 @@
      "margin": 1.5,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2013104230",
+   "dam": "Estephe ()",
+   "damId": "000a01251e",
+   "damsireId": "000a00185d",
+   "pedAt": "2026-12-12T04:12:05.254Z"
   },
   "2023102674": {
    "name": "コウソクルリアン",
@@ -449511,8 +449601,8 @@
   },
   "2023104066": {
    "name": "バケラッタ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Hokko Tarumae",
+   "damsire": "Suzuka Mambo",
    "fetchedAt": "2026-11-20T01:37:17.710Z",
    "runs": [
     {
@@ -449691,7 +449781,12 @@
      "margin": 2,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2009100921",
+   "dam": "Inazuma Mambo",
+   "damId": "2014102092",
+   "damsireId": "2001103890",
+   "pedAt": "2026-12-12T04:11:42.623Z"
   },
   "2023104072": {
    "name": "スナークシャラク",
@@ -454313,8 +454408,8 @@
   },
   "2023104596": {
    "name": "ペルセポネ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Nadal ()",
+   "damsire": "South Vigorous",
    "fetchedAt": "2026-11-20T01:39:04.465Z",
    "runs": [
     {
@@ -454457,7 +454552,12 @@
      "margin": -0.2,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a016e99",
+   "dam": "Haru Sansan",
+   "damId": "2008105046",
+   "damsireId": "1996110138",
+   "pedAt": "2026-12-12T04:11:16.576Z"
   },
   "2023104603": {
    "name": "チェイサー",
@@ -459093,8 +459193,8 @@
   },
   "2023105006": {
    "name": "フジサン",
-   "sire": null,
-   "damsire": null,
+   "sire": "Kizuna",
+   "damsire": "Tapit ()",
    "fetchedAt": "2026-11-20T01:38:22.172Z",
    "runs": [
     {
@@ -459199,7 +459299,12 @@
      "margin": 1,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2010105827",
+   "dam": "All in Fun ()",
+   "damId": "000a01a95b",
+   "damsireId": "000a011248",
+   "pedAt": "2026-12-12T04:12:07.864Z"
   },
   "2023105024": {
    "name": "ダノンステート",
@@ -472321,8 +472426,8 @@
   },
   "2023105783": {
    "name": "ホールドザデイ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Danon Smash",
+   "damsire": "Orfevre",
    "fetchedAt": "2026-11-20T01:38:45.298Z",
    "runs": [
     {
@@ -472475,7 +472580,12 @@
      "margin": 0.9,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2015102377",
+   "dam": "Day of Joy",
+   "damId": "2017102398",
+   "damsireId": "2008102636",
+   "pedAt": "2026-12-12T04:10:45.176Z"
   },
   "2023105786": {
    "name": "ロードアマルフィ",
@@ -502083,8 +502193,8 @@
   },
   "2024101370": {
    "name": "クインズローマ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Isla Bonita",
+   "damsire": "Twining ()",
    "fetchedAt": "2026-11-20T01:30:16.851Z",
    "runs": [
     {
@@ -502107,7 +502217,12 @@
      "margin": 0.9,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2011103565",
+   "dam": "Keiai Edel",
+   "damId": "2005106637",
+   "damsireId": "000a000006",
+   "pedAt": "2026-12-12T04:10:54.938Z"
   },
   "2024101391": {
    "name": "フェスティヴガッツ",
@@ -514325,8 +514440,8 @@
   },
   "2024103705": {
    "name": "マイバーゲン",
-   "sire": null,
-   "damsire": null,
+   "sire": "Real Steel",
+   "damsire": "Deep Sky",
    "fetchedAt": "2026-11-20T01:35:59.544Z",
    "runs": [
     {
@@ -514350,7 +514465,12 @@
      "margin": 3.1,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2012104889",
+   "dam": "Karelia",
+   "damId": "2012101585",
+   "damsireId": "2005101358",
+   "pedAt": "2026-12-12T04:10:17.496Z"
   },
   "2024103729": {
    "name": "アルファマロン",
@@ -517099,8 +517219,8 @@
   },
   "2024104565": {
    "name": "チャンピオンリング",
-   "sire": null,
-   "damsire": null,
+   "sire": "Nadal ()",
+   "damsire": "Deep Impact",
    "fetchedAt": "2026-11-20T01:30:33.874Z",
    "runs": [
     {
@@ -517125,7 +517245,12 @@
      "margin": 2.5,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a016e99",
+   "dam": "Sans Toi Mamie",
+   "damId": "2018103934",
+   "damsireId": "2002100816",
+   "pedAt": "2026-12-12T04:11:02.484Z"
   },
   "2024104575": {
    "name": "ウメヒナタ",
@@ -518702,8 +518827,8 @@
   },
   "2024104713": {
    "name": "サイモンククナ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Declaration of War",
+   "damsire": "Black Tide",
    "fetchedAt": "2026-11-20T01:30:06.130Z",
    "runs": [
     {
@@ -518726,7 +518851,12 @@
      "margin": 2.3,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a0136f6",
+   "dam": "Fruitful Days",
+   "damId": "2017103800",
+   "damsireId": "2001103312",
+   "pedAt": "2026-12-12T04:11:26.912Z"
   },
   "2024104717": {
    "name": "トリオハピネス",
@@ -518949,8 +519079,8 @@
   },
   "2024104733": {
    "name": "オンアロール",
-   "sire": null,
-   "damsire": null,
+   "sire": "Life Is Good ()",
+   "damsire": "Constitution ()",
    "fetchedAt": "2026-11-20T01:30:09.935Z",
    "runs": [
     {
@@ -519013,7 +519143,12 @@
      "margin": 1.9,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "000a01b91e",
+   "dam": "Love in the Air ()",
+   "damId": "000a01fcd5",
+   "damsireId": "000a012973",
+   "pedAt": "2026-12-12T04:10:57.550Z"
   },
   "2024104736": {
    "name": "パルセノスミハ",
@@ -521514,8 +521649,8 @@
   },
   "2024105274": {
    "name": "ウィリーウィリー",
-   "sire": null,
-   "damsire": null,
+   "sire": "Danon Smash",
+   "damsire": "Deep Impact",
    "fetchedAt": "2026-11-20T01:31:17.822Z",
    "runs": [
     {
@@ -521558,7 +521693,12 @@
      "margin": 1.1,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2015102377",
+   "dam": "Windy Spell",
+   "damId": "2017105528",
+   "damsireId": "2002100816",
+   "pedAt": "2026-12-12T04:11:06.060Z"
   },
   "2024105282": {
    "name": "キャンディリヒト",
@@ -527106,8 +527246,8 @@
   },
   "2024106219": {
    "name": "ドミナント",
-   "sire": null,
-   "damsire": null,
+   "sire": "Contrail",
+   "damsire": "Orfevre",
    "fetchedAt": "2026-11-20T01:29:57.307Z",
    "runs": [
     {
@@ -527150,7 +527290,12 @@
      "margin": 0.6,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2017101835",
+   "dam": "Espoir",
+   "damId": "2016104514",
+   "damsireId": "2008102636",
+   "pedAt": "2026-12-12T04:11:00.402Z"
   },
   "2024106221": {
    "name": "インヴィディア",
@@ -527374,8 +527519,8 @@
   },
   "2024106239": {
    "name": "スクリプトール",
-   "sire": null,
-   "damsire": null,
+   "sire": "Mikki Isle",
+   "damsire": "High Chaparral ()",
    "fetchedAt": "2026-11-20T01:36:04.687Z",
    "runs": [
     {
@@ -527440,7 +527585,12 @@
      "margin": 1.3,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2011103916",
+   "dam": "Elektrum ()",
+   "damId": "000a0137fb",
+   "damsireId": "000a010270",
+   "pedAt": "2026-12-12T04:10:12.904Z"
   },
   "2024106242": {
    "name": "フォンテキアーラ",
@@ -530154,8 +530304,8 @@
   },
   "2024106639": {
    "name": "シホノノービレ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Efforia",
+   "damsire": "Deep Impact",
    "fetchedAt": "2026-11-20T01:31:26.448Z",
    "runs": [
     {
@@ -530178,7 +530328,12 @@
      "margin": 0.3,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2018105027",
+   "dam": "Mi Diosa",
+   "damId": "2016104633",
+   "damsireId": "2002100816",
+   "pedAt": "2026-12-12T04:11:45.026Z"
   },
   "2024106649": {
    "name": "ドラゴンバルド",
@@ -532474,8 +532629,8 @@
   },
   "2024107005": {
    "name": "ヴェールネージュ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Orfevre",
+   "damsire": "French Deputy ()",
    "fetchedAt": "2026-11-20T01:37:40.825Z",
    "runs": [
     {
@@ -532518,7 +532673,12 @@
      "margin": 0.8,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2008102636",
+   "dam": "Shinano Neige",
+   "damId": "2006102742",
+   "damsireId": "000a00013a",
+   "pedAt": "2026-12-12T04:11:31.875Z"
   },
   "2024107009": {
    "name": "ショウナンバトレニ",

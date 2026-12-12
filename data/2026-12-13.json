@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-12T03:57:53.624Z",
+  "generatedAt": "2026-12-12T11:18:34.234Z",
   "source": "netkeiba (JRA)",
   "venues": [
     {
@@ -9,7 +9,7 @@
       "grade": "",
       "title": "5回 4日目",
       "category": null,
-      "desc": "",
+      "desc": "天気： 芝(A)：良 ダ：重",
       "races": [
         {
           "no": 1,
@@ -11949,7 +11949,7 @@
       "grade": "",
       "title": "5回 4日目",
       "category": null,
-      "desc": "",
+      "desc": "天気： 芝(A)：良 ダ：良",
       "races": [
         {
           "no": 1,
@@ -21597,7 +21597,7 @@
       "grade": "",
       "title": "4回 4日目",
       "category": null,
-      "desc": "",
+      "desc": "天気： 芝(A)：良 ダ：稍",
       "races": [
         {
           "no": 1,
@@ -35204,6 +35204,6 @@
   "quality": {
     "errors": [],
     "warnings": 0,
-    "checkedAt": "2026-12-12T03:57:53.627Z"
+    "checkedAt": "2026-12-12T11:18:34.236Z"
   }
 }

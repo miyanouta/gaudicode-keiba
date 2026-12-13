@@ -495,14 +495,23 @@ window.setRaceVer = function(key, ver){
 };
 // 変更通知モーダル (2026-11-25): 固定バナーだと他の表示を隠すので、レースを
 // 開いた時に一面に出す。「本日は表示しない」にチェックを入れて閉じたら、
-// その日はもう出さない (localStorage に日付で保存)。未チェックなら開く
-// たびに出る。どちらでも閉じれば一旦消える。
+// その日はもう出さない (localStorage に日付で保存)。チェック無しで閉じた
+// 場合も、会場・レースを変えるたびに出ないよう数時間は出さない
+// (2026-12-13 ユーザー指示: 一度消したら数時間おきに)。
+const CHANGE_NOTICE_SNOOZE_MS = 6 * 60 * 60 * 1000;
 function changeNoticeMuted(){
-  try { return localStorage.getItem('gaudiChangeMute') === todayStrJST(); } catch(e){ return false; }
+  try {
+    if(localStorage.getItem('gaudiChangeMute') === todayStrJST()) return true;
+    const closedAt = Number(localStorage.getItem('gaudiChangeClosedAt') || 0);
+    return closedAt > 0 && (Date.now() - closedAt) < CHANGE_NOTICE_SNOOZE_MS;
+  } catch(e){ return false; }
 }
 window.closeChangeNotice = function(goVer){
   const cb = document.getElementById('changeNoticeMute');
-  if(cb && cb.checked){ try { localStorage.setItem('gaudiChangeMute', todayStrJST()); } catch(e){} }
+  try {
+    if(cb && cb.checked) localStorage.setItem('gaudiChangeMute', todayStrJST());
+    localStorage.setItem('gaudiChangeClosedAt', String(Date.now()));
+  } catch(e){}
   const el = document.getElementById('changeNotice');
   if(el) el.remove();
   state.noticeClosedFor = state.noticeKey;

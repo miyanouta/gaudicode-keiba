@@ -679,7 +679,7 @@ function renderContent(){
 
   // 予想 (朝固定版 / 最新版)
   const p = !p0 ? p0 : (showMorning && p0.morning)
-    ? Object.assign({}, p0, { honmei: p0.morning.honmei, ana: p0.morning.ana, plans: p0.morning.plans, plansTan: p0.morning.plansTan, sanrenpuku: p0.morning.sanrenpuku, sanrentan: p0.morning.sanrentan, comment: p0.morning.comment, revised: false })
+    ? Object.assign({}, p0, { honmei: p0.morning.honmei, ana: p0.morning.ana, plans: p0.morning.plans, plansTan: p0.morning.plansTan, sanrenpuku: p0.morning.sanrenpuku, sanrentan: p0.morning.sanrentan, comment: p0.morning.comment, shoubuSwap: p0.morning.shoubuSwap || null, revised: false })
     : p0;
   if(p0){
     const btnBase = 'border-radius:8px;padding:6px 14px;font-size:13.5px;cursor:pointer;font-weight:700;';
@@ -733,7 +733,7 @@ function renderContent(){
         (p.plansTan && p.plansTan[k] ? '<div class="k" style="font-size:12px;color:var(--sub);margin:8px 0 4px">三連単</div><div class="combos" style="font-size:15px">'+p.plansTan[k].map(cc=>{ const o = r.oddsTan && r.oddsTan[cc.replace(/→/g,'-')]; return wrapHit(esc(cc) + (o ? '<span class="odds">' + o.toFixed(1) + '倍</span>' : ''), hitTan(cc)); }).join(' ／ ')+'</div>' : '') +
         (k==='shoubu' && p.ana ? '<div class="ana">穴候補: '+p.ana.num+'番 '+esc(p.ana.name)+'（'+esc(p.ana.reason)+'）</div>' : '') +
         '</div>').join('');
-      html += '<div style="font-size:12px;color:var(--sub);margin-top:6px">鉄板は穴候補を中心にした買い目（全点に穴候補入り）。バランスは鉄板にスコア純正を足したもの、勝負はバランスに中核5頭のボックスを併合したものです。三連単・勝負は本命を1着に固定したフォーメーションです。' + (r.odds ? '買い目横の数字はオッズ（取得時点）です。' : '') + '</div>';
+      html += '<div style="font-size:12px;color:var(--sub);margin-top:6px">鉄板は穴候補を中心にした買い目（全点に穴候補入り）。バランスは鉄板にスコア純正を足したもの、' + (p.shoubuSwap && p.shoubuSwap.applied ? '勝負は中核5頭ボックスの弱い2組を、候補8頭から組確率の高い組に差し替えた10点です（2026-12-14分から）。' : '勝負はバランスに中核5頭のボックスを併合したものです。') + '三連単・勝負は本命を1着に固定したフォーメーションです。' + (r.odds ? '買い目横の数字はオッズ（取得時点）です。' : '') + '</div>';
     }
 
     if(p.comment) html += '<details class="comment-fold"><summary>コメントを読む</summary><div class="comment" style="margin-top:8px">'+esc(p.comment)+'</div></details>';

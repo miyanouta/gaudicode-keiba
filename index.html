@@ -136,6 +136,21 @@
   .ticker{flex:none;overflow:hidden;background:linear-gradient(90deg,rgba(255,176,32,.16),rgba(255,176,32,.04));border-bottom:1px solid var(--line);white-space:nowrap}
   .ticker-inner{display:inline-block;padding:7px 0;font-size:13.5px;font-weight:700;animation:tickmove 40s linear infinite;will-change:transform}
   @keyframes tickmove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  /* 想定隊列（試作）: 前走通過順位からの位置取り推定を帯で並べる */
+  .form-band{display:flex;align-items:flex-start;gap:9px;padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.07)}
+  .form-band:last-of-type{border-bottom:0}
+  .form-label{flex:none;width:54px;font-size:12.5px;font-weight:800;color:var(--accent);padding-top:5px;letter-spacing:.04em;white-space:nowrap}
+  .form-label.unknown{color:var(--sub)}
+  .form-horses{display:flex;flex-wrap:wrap;gap:7px 9px;min-width:0}
+  .form-horse{display:inline-flex;align-items:center;gap:4px;background:var(--panel2);border:1px solid rgba(255,255,255,.05);border-radius:999px;padding:3px 10px 3px 4px;font-size:12.5px;font-weight:700;white-space:nowrap}
+  .form-horse .bchip{margin-right:0;vertical-align:0}
+  .form-horse .fmark{color:var(--accent);font-weight:800}
+  .form-horse.unknown{opacity:.55}
+  .form-horse.actual-glow{border-color:#ffd54f;animation:actualglow 1.3s ease-in-out infinite}
+  @keyframes actualglow{0%,100%{box-shadow:0 0 0 1px #ffd54f,0 0 8px 1px rgba(255,180,0,.45)}50%{box-shadow:0 0 0 2px #ffe082,0 0 18px 6px rgba(255,190,0,.85)}}
+  @media (prefers-reduced-motion:reduce){.form-horse.actual-glow{animation:none;box-shadow:0 0 0 2px #ffd54f,0 0 12px 3px rgba(255,180,0,.7)}}
+  .rank-badge{display:inline-block;background:var(--gold-grad);color:#191102;border-radius:5px;padding:1px 6px;font-size:10.5px;font-weight:800}
+  .form-note{margin-top:8px;font-size:12.5px;color:var(--sub);line-height:1.7}
 </style>
 <style>#fetchBtn{display:none!important}</style></head>
 <body>
@@ -498,6 +513,66 @@ function horseChip(h){
   return '<span class="bchip" style="background:'+c[0]+';color:'+c[1]+'">'+h.num+'</span>';
 }
 
+// 想定隊列（試作）: 前走までの通過順位から想定位置比率を推定して並べる。
+// 方式は測定レポート keiba-sim-formation-20261213 と同一（相対位置の加重平均、
+// 直近走ほど重い）。表示のみで、予想・買い目には使っていない。
+function estPosition(h){
+  const runs = (h.pastRuns || []).filter(pr => pr.corners && pr.corners.length && pr.field).slice(0, 4);
+  if(!runs.length) return null;
+  let num = 0, den = 0;
+  runs.forEach((pr, i) => {
+    const w = 4 - i, c = pr.corners, f = pr.field;
+    const early = c[0] / f;
+    const mid = c.length >= 2 ? c[Math.floor(c.length / 2)] / f : early;
+    num += w * (0.5 * early + 0.5 * mid); den += w;
+  });
+  return num / den;
+}
+function styleOf(est){
+  if(est == null) return '不明';
+  if(est <= 0.18) return '逃げ';
+  if(est <= 0.38) return '先行';
+  if(est <= 0.65) return '中団';
+  return '後方';
+}
+function formationHtml(r){
+  const horses = r.horses || [];
+  if(!horses.length) return '';
+  const rankOf = {};
+  if(r.result && r.result.top3) r.result.top3.forEach((n, i) => { rankOf[n] = i + 1; });
+  const bands = { '逃げ': [], '先行': [], '中団': [], '後方': [], '不明': [] };
+  let covered = 0;
+  horses.forEach(h => {
+    const est = estPosition(h);
+    if(est != null) covered++;
+    bands[styleOf(est)].push({ h, est });
+  });
+  Object.keys(bands).forEach(k => bands[k].sort((a, b) =>
+    ((a.est == null ? 9 : a.est) - (b.est == null ? 9 : b.est)) || (a.h.num - b.h.num)));
+  const chip = (x) => {
+    const rank = rankOf[x.h.num];
+    return '<span class="form-horse' + (x.est == null ? ' unknown' : '') + (rank ? ' actual-glow' : '') + '">' +
+      horseChip(x.h) +
+      (x.h.mark ? '<span class="fmark">' + esc(x.h.mark) + '</span>' : '') +
+      esc(x.h.name) +
+      (rank ? '<span class="rank-badge">' + rank + '着</span>' : '') +
+      '</span>';
+  };
+  let html = '<div class="card"><h4>想定隊列（試作）</h4>';
+  ['逃げ', '先行', '中団', '後方', '不明'].forEach(k => {
+    if(!bands[k].length) return;
+    html += '<div class="form-band"><div class="form-label' + (k === '不明' ? ' unknown' : '') + '">' +
+      (k === '不明' ? '位置不明' : k) + '</div><div class="form-horses">' +
+      bands[k].map(chip).join('') + '</div></div>';
+  });
+  html += '<div class="form-note">試作表示です。各馬の前走までの通過順位から想定位置を推定して、前（上）から後ろ（下）へ並べています。' +
+    '通過順位データがあるのは ' + covered + '/' + horses.length + '頭で、データの無い馬は「位置不明」に分けています。' +
+    '予想・買い目にはまだ使っていません。' +
+    (r.result ? '金色に光っている馬が実際の1〜3着で、バッジが着順です。' : '') +
+    '</div></div>';
+  return html;
+}
+
 function renderContent(){
   const v = state.data.venues[state.venueIdx];
   const r = v.races[state.raceIdx];
@@ -568,6 +643,9 @@ function renderContent(){
       '<td>'+Number(x.score).toFixed(3)+'</td></tr>';
   });
   html += '</tbody></table><div style="margin-top:6px;font-size:12.5px;color:var(--sub)">近走着順は左が前走。スコアは近5走の着順・着差、馬場/距離適性、斤量、枠順を合成したGAUDICODE競馬AIの評価値です（高いほど有力）。馬番の色は枠色です。</div></div>';
+
+  // 想定隊列（試作・表示のみ）
+  html += formationHtml(r);
 
   // 予想 (朝固定版 / 最新版)
   const p = !p0 ? p0 : (showMorning && p0.morning)

@@ -1,0 +1,1464 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-18T16:36:45.013Z",
+  "source": "netkeiba (JRA)",
+  "positionData": {
+    "covered": 17,
+    "total": 18,
+    "coveredBefore": 17,
+    "merged": 0,
+    "fetched": 0,
+    "failed": 1,
+    "skippedRecent": 0,
+    "stopped": "HTTP 403",
+    "checkedAt": "2026-12-18T16:36:45.013Z"
+  },
+  "venues": [
+    {
+      "id": "06",
+      "name": "中山",
+      "grade": "",
+      "title": "5回 6日目",
+      "category": null,
+      "desc": "",
+      "races": [
+        {
+          "no": 1,
+          "raceId": "202606050601",
+          "name": "2歳未勝利",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 2,
+          "raceId": "202606050602",
+          "name": "2歳未勝利",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 3,
+          "raceId": "202606050603",
+          "name": "2歳未勝利",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 4,
+          "raceId": "202606050604",
+          "name": "3歳以上障害未勝利",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 5,
+          "raceId": "202606050605",
+          "name": "2歳新馬",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 6,
+          "raceId": "202606050606",
+          "name": "2歳新馬",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 7,
+          "raceId": "202606050607",
+          "name": "2歳未勝利",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 8,
+          "raceId": "202606050608",
+          "name": "3歳以上1勝クラス",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 9,
+          "raceId": "202606050609",
+          "name": "チバテレ杯",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 10,
+          "raceId": "202606050610",
+          "name": "北総S",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 11,
+          "raceId": "202606050611",
+          "name": "ディセンバー",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 12,
+          "raceId": "202606050612",
+          "name": "3歳以上2勝クラス",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "name": "阪神",
+      "grade": "",
+      "title": "5回 6日目",
+      "category": null,
+      "desc": "",
+      "races": [
+        {
+          "no": 1,
+          "raceId": "202609050601",
+          "name": "2歳未勝利",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 2,
+          "raceId": "202609050602",
+          "name": "2歳未勝利",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 3,
+          "raceId": "202609050603",
+          "name": "2歳未勝利",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 4,
+          "raceId": "202609050604",
+          "name": "2歳未勝利",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 5,
+          "raceId": "202609050605",
+          "name": "2歳新馬",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 6,
+          "raceId": "202609050606",
+          "name": "2歳新馬",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 7,
+          "raceId": "202609050607",
+          "name": "3歳以上1勝クラス",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 8,
+          "raceId": "202609050608",
+          "name": "3歳以上2勝クラス",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 9,
+          "raceId": "202609050609",
+          "name": "御影S",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 10,
+          "raceId": "202609050610",
+          "name": "ベテルギウス",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 11,
+          "raceId": "202609050611",
+          "name": "朝日杯FS",
+          "status": "ready",
+          "startTime": "15:40",
+          "course": "芝1600m",
+          "horses": [
+            {
+              "num": 1,
+              "horseId": "2024103936",
+              "waku": 1,
+              "name": "ニシノフランケン",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "幸",
+              "trainer": "栗東北出",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-10-10",
+                  "venue": "京都",
+                  "raceName": "紫菊賞 1勝",
+                  "surface": "芝",
+                  "distance": 2000,
+                  "going": "良",
+                  "pos": 4,
+                  "field": 6,
+                  "popularity": 4,
+                  "jockey": "幸英明",
+                  "carriedWeight": 56,
+                  "corners": [
+                    6,
+                    6,
+                    6,
+                    6
+                  ],
+                  "margin": 0.1,
+                  "valid": true
+                },
+                {
+                  "date": "2026-07-18",
+                  "venue": "小倉",
+                  "raceName": "2歳未勝利",
+                  "surface": "芝",
+                  "distance": 1800,
+                  "going": "稍重",
+                  "pos": 1,
+                  "field": 11,
+                  "popularity": 2,
+                  "jockey": "亀田温心",
+                  "carriedWeight": 55,
+                  "corners": [
+                    10,
+                    10,
+                    7,
+                    7
+                  ],
+                  "margin": 0,
+                  "valid": true
+                },
+                {
+                  "date": "2026-06-07",
+                  "venue": "阪神",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1400,
+                  "going": "稍重",
+                  "pos": 3,
+                  "field": 11,
+                  "popularity": 10,
+                  "jockey": "亀田温心",
+                  "carriedWeight": 55,
+                  "corners": [
+                    8,
+                    8
+                  ],
+                  "margin": 0.4,
+                  "valid": true
+                }
+              ],
+              "score": 0.776,
+              "mark": ""
+            },
+            {
+              "num": 2,
+              "horseId": "2024107032",
+              "waku": 1,
+              "name": "ブルージェイ",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "ルメール",
+              "trainer": "美浦加藤征",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-08-22",
+                  "venue": "札幌",
+                  "raceName": "クローバー OP",
+                  "surface": "芝",
+                  "distance": 1500,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 14,
+                  "popularity": 2,
+                  "jockey": "鮫島克駿",
+                  "carriedWeight": 55,
+                  "corners": [
+                    3,
+                    4,
+                    4
+                  ],
+                  "margin": 0,
+                  "valid": true
+                },
+                {
+                  "date": "2026-08-01",
+                  "venue": "札幌",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1500,
+                  "going": "稍重",
+                  "pos": 1,
+                  "field": 12,
+                  "popularity": 1,
+                  "jockey": "鮫島克駿",
+                  "carriedWeight": 55,
+                  "corners": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "margin": 0,
+                  "valid": true
+                }
+              ],
+              "score": 1.062,
+              "mark": "◎"
+            },
+            {
+              "num": 3,
+              "horseId": "2024106204",
+              "waku": 2,
+              "name": "レゾルーティオ",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "西村淳",
+              "trainer": "栗東坂口",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-07-25",
+                  "venue": "新潟",
+                  "raceName": "2歳未勝利",
+                  "surface": "芝",
+                  "distance": 1800,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 10,
+                  "popularity": 1,
+                  "jockey": "斎藤新",
+                  "carriedWeight": 55,
+                  "corners": [
+                    1,
+                    1
+                  ],
+                  "margin": 0,
+                  "valid": true
+                },
+                {
+                  "date": "2026-07-04",
+                  "venue": "福島",
+                  "raceName": "2歳未勝利",
+                  "surface": "芝",
+                  "distance": 1800,
+                  "going": "稍重",
+                  "pos": 3,
+                  "field": 8,
+                  "popularity": 2,
+                  "jockey": "北村友一",
+                  "carriedWeight": 55,
+                  "corners": [
+                    3,
+                    4,
+                    3,
+                    3
+                  ],
+                  "margin": 0.4,
+                  "valid": true
+                },
+                {
+                  "date": "2026-06-07",
+                  "venue": "阪神",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1400,
+                  "going": "稍重",
+                  "pos": 4,
+                  "field": 11,
+                  "popularity": 1,
+                  "jockey": "西村淳也",
+                  "carriedWeight": 55,
+                  "corners": [
+                    4,
+                    4
+                  ],
+                  "margin": 0.6,
+                  "valid": true
+                }
+              ],
+              "score": 0.851,
+              "mark": ""
+            },
+            {
+              "num": 4,
+              "horseId": "2024102281",
+              "waku": 2,
+              "name": "サトノハクマイ",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "戸崎圭",
+              "trainer": "美浦斎藤誠",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-09-12",
+                  "venue": "中山",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1600,
+                  "going": "重",
+                  "pos": 1,
+                  "field": 11,
+                  "popularity": 1,
+                  "jockey": "斎藤新",
+                  "carriedWeight": 55,
+                  "corners": [
+                    2,
+                    2,
+                    2
+                  ],
+                  "margin": 0,
+                  "valid": true
+                }
+              ],
+              "score": 1.062,
+              "mark": "○"
+            },
+            {
+              "num": 5,
+              "horseId": "2024106633",
+              "waku": 3,
+              "name": "ブレイクソロ",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "横山武",
+              "trainer": "美浦斎藤誠",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-10-10",
+                  "venue": "東京",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1600,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 14,
+                  "popularity": 4,
+                  "jockey": "斎藤新",
+                  "carriedWeight": 56,
+                  "corners": [
+                    6,
+                    5
+                  ],
+                  "margin": 0,
+                  "valid": true
+                }
+              ],
+              "score": 1.05,
+              "mark": "▲"
+            },
+            {
+              "num": 6,
+              "horseId": "2024100445",
+              "waku": 3,
+              "name": "ロンドンガーズ",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "斎藤",
+              "trainer": "栗東前川",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-10-17",
+                  "venue": "京都",
+                  "raceName": "もみじS OP",
+                  "surface": "芝",
+                  "distance": 1400,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 7,
+                  "popularity": 1,
+                  "jockey": "松山弘平",
+                  "carriedWeight": 56,
+                  "corners": [
+                    1,
+                    1
+                  ],
+                  "margin": 0,
+                  "valid": true
+                },
+                {
+                  "date": "2026-07-19",
+                  "venue": "函館",
+                  "raceName": "函館2歳S GIII",
+                  "surface": "芝",
+                  "distance": 1200,
+                  "going": "重",
+                  "pos": 12,
+                  "field": 13,
+                  "popularity": 3,
+                  "jockey": "北村友一",
+                  "carriedWeight": 55,
+                  "corners": [
+                    4,
+                    4
+                  ],
+                  "margin": 1.7,
+                  "valid": true
+                },
+                {
+                  "date": "2026-06-13",
+                  "venue": "阪神",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1200,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 11,
+                  "popularity": 2,
+                  "jockey": "松山弘平",
+                  "carriedWeight": 55,
+                  "corners": [
+                    1,
+                    1
+                  ],
+                  "margin": 0,
+                  "valid": true
+                }
+              ],
+              "score": 0.711,
+              "mark": ""
+            },
+            {
+              "num": 7,
+              "horseId": "2024103816",
+              "waku": 4,
+              "name": "ティフォシ",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "Ｍデムーロ",
+              "trainer": "栗東宮地",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-09-05",
+                  "venue": "阪神",
+                  "raceName": "2歳未勝利",
+                  "surface": "芝",
+                  "distance": 1800,
+                  "going": "稍重",
+                  "pos": 1,
+                  "field": 5,
+                  "popularity": 1,
+                  "jockey": "Ｍ．デム",
+                  "carriedWeight": 55,
+                  "corners": [
+                    1,
+                    2
+                  ],
+                  "margin": 0,
+                  "valid": true
+                },
+                {
+                  "date": "2026-08-16",
+                  "venue": "中京",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1600,
+                  "going": "良",
+                  "pos": 2,
+                  "field": 8,
+                  "popularity": 7,
+                  "jockey": "Ｍ．デム",
+                  "carriedWeight": 55,
+                  "corners": [
+                    4,
+                    3,
+                    3
+                  ],
+                  "margin": 0,
+                  "valid": true
+                }
+              ],
+              "score": 0.979,
+              "mark": ""
+            },
+            {
+              "num": 8,
+              "horseId": "2024104442",
+              "waku": 4,
+              "name": "イッペイ",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "浜中",
+              "trainer": "栗東松永幹",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-10-03",
+                  "venue": "京都",
+                  "raceName": "2歳未勝利",
+                  "surface": "芝",
+                  "distance": 1800,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 10,
+                  "popularity": 4,
+                  "jockey": "浜中俊",
+                  "carriedWeight": 56,
+                  "corners": [
+                    1,
+                    1
+                  ],
+                  "margin": 0,
+                  "valid": true
+                },
+                {
+                  "date": "2026-09-06",
+                  "venue": "札幌",
+                  "raceName": "2歳未勝利",
+                  "surface": "芝",
+                  "distance": 2000,
+                  "going": "良",
+                  "pos": 3,
+                  "field": 10,
+                  "popularity": 2,
+                  "jockey": "浜中俊",
+                  "carriedWeight": 55,
+                  "corners": [
+                    7,
+                    7,
+                    8,
+                    6
+                  ],
+                  "margin": 0.5,
+                  "valid": true
+                },
+                {
+                  "date": "2026-08-15",
+                  "venue": "札幌",
+                  "raceName": "2歳未勝利",
+                  "surface": "芝",
+                  "distance": 1800,
+                  "going": "良",
+                  "pos": 4,
+                  "field": 10,
+                  "popularity": 2,
+                  "jockey": "浜中俊",
+                  "carriedWeight": 55,
+                  "corners": [
+                    5,
+                    5,
+                    2,
+                    2
+                  ],
+                  "margin": 0.5,
+                  "valid": true
+                },
+                {
+                  "date": "2026-07-18",
+                  "venue": "函館",
+                  "raceName": "2歳未勝利",
+                  "surface": "芝",
+                  "distance": 1800,
+                  "going": "良",
+                  "pos": 2,
+                  "field": 8,
+                  "popularity": 2,
+                  "jockey": "浜中俊",
+                  "carriedWeight": 55,
+                  "corners": [
+                    3,
+                    3,
+                    2,
+                    2
+                  ],
+                  "margin": 0.1,
+                  "valid": true
+                }
+              ],
+              "score": 0.864,
+              "mark": ""
+            },
+            {
+              "num": 9,
+              "horseId": "2024105815",
+              "waku": 5,
+              "name": "カレンハウ",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "松若",
+              "trainer": "栗東柴田",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-10-17",
+                  "venue": "京都",
+                  "raceName": "もみじS OP",
+                  "surface": "芝",
+                  "distance": 1400,
+                  "going": "良",
+                  "pos": 3,
+                  "field": 7,
+                  "popularity": 3,
+                  "jockey": "松若風馬",
+                  "carriedWeight": 56,
+                  "corners": [
+                    3,
+                    3
+                  ],
+                  "margin": 0,
+                  "valid": true
+                },
+                {
+                  "date": "2026-08-08",
+                  "venue": "新潟",
+                  "raceName": "ダリア賞 OP",
+                  "surface": "芝",
+                  "distance": 1400,
+                  "going": "良",
+                  "pos": 3,
+                  "field": 9,
+                  "popularity": 3,
+                  "jockey": "戸崎圭太",
+                  "carriedWeight": 55,
+                  "corners": [
+                    3,
+                    3
+                  ],
+                  "margin": 0.5,
+                  "valid": true
+                },
+                {
+                  "date": "2026-07-11",
+                  "venue": "小倉",
+                  "raceName": "2歳未勝利",
+                  "surface": "芝",
+                  "distance": 1200,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 12,
+                  "popularity": 1,
+                  "jockey": "松山弘平",
+                  "carriedWeight": 55,
+                  "corners": [
+                    2,
+                    2
+                  ],
+                  "margin": 0,
+                  "valid": true
+                },
+                {
+                  "date": "2026-06-13",
+                  "venue": "阪神",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1200,
+                  "going": "良",
+                  "pos": 3,
+                  "field": 11,
+                  "popularity": 7,
+                  "jockey": "高杉吏麒",
+                  "carriedWeight": 55,
+                  "corners": [
+                    5,
+                    5
+                  ],
+                  "margin": 0.6,
+                  "valid": true
+                }
+              ],
+              "score": 0.787,
+              "mark": ""
+            },
+            {
+              "num": 10,
+              "horseId": "2024104696",
+              "waku": 5,
+              "name": "トウシンマジック",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "武豊",
+              "trainer": "美浦秋本",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-08-23",
+                  "venue": "新潟",
+                  "raceName": "新潟2歳S GIII",
+                  "surface": "芝",
+                  "distance": 1600,
+                  "going": "良",
+                  "pos": 2,
+                  "field": 10,
+                  "popularity": 2,
+                  "jockey": "コレット",
+                  "carriedWeight": 55,
+                  "corners": [
+                    4,
+                    4
+                  ],
+                  "margin": 0.2,
+                  "valid": true
+                },
+                {
+                  "date": "2026-07-26",
+                  "venue": "新潟",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1600,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 9,
+                  "popularity": 3,
+                  "jockey": "コレット",
+                  "carriedWeight": 55,
+                  "corners": [
+                    6,
+                    6
+                  ],
+                  "margin": 0,
+                  "valid": true
+                }
+              ],
+              "score": 0.982,
+              "mark": ""
+            },
+            {
+              "num": 11,
+              "horseId": "2024101722",
+              "waku": 6,
+              "name": "ブラッドバローズ",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "松山",
+              "trainer": "栗東杉山晴",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-09-19",
+                  "venue": "阪神",
+                  "raceName": "野路菊S OP",
+                  "surface": "芝",
+                  "distance": 1600,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 6,
+                  "popularity": 2,
+                  "jockey": "松山弘平",
+                  "carriedWeight": 55,
+                  "corners": [
+                    1,
+                    1
+                  ],
+                  "margin": 0,
+                  "valid": true
+                },
+                {
+                  "date": "2026-09-12",
+                  "venue": "阪神",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1600,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 10,
+                  "popularity": 2,
+                  "jockey": "松若風馬",
+                  "carriedWeight": 55,
+                  "corners": [
+                    1,
+                    1
+                  ],
+                  "margin": 0,
+                  "valid": true
+                }
+              ],
+              "score": 1.05,
+              "mark": "△"
+            },
+            {
+              "num": 12,
+              "horseId": "2024107034",
+              "waku": 6,
+              "name": "ラスゲアード",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "北村友",
+              "trainer": "栗東長谷川",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [],
+              "score": 0.4,
+              "mark": ""
+            },
+            {
+              "num": 13,
+              "horseId": "2024103911",
+              "waku": 7,
+              "name": "シェフザーデ",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "岩田望",
+              "trainer": "栗東野中",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-10-18",
+                  "venue": "京都",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1400,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 18,
+                  "popularity": 1,
+                  "jockey": "岩田望来",
+                  "carriedWeight": 56,
+                  "corners": [
+                    5,
+                    3
+                  ],
+                  "margin": 0,
+                  "valid": true
+                }
+              ],
+              "score": 1.038,
+              "mark": "△"
+            },
+            {
+              "num": 14,
+              "horseId": "2024105790",
+              "waku": 7,
+              "name": "ボーデコール",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "津村",
+              "trainer": "美浦柄崎",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-08-01",
+                  "venue": "新潟",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1400,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 18,
+                  "popularity": 1,
+                  "jockey": "津村明秀",
+                  "carriedWeight": 55,
+                  "corners": [
+                    3,
+                    4
+                  ],
+                  "margin": 0,
+                  "valid": true
+                }
+              ],
+              "score": 1.038,
+              "mark": "△"
+            },
+            {
+              "num": 15,
+              "horseId": "2024108265",
+              "waku": 7,
+              "name": "ホウキフジ",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "原",
+              "trainer": "栗東高野",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-10-18",
+                  "venue": "京都",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1400,
+                  "going": "良",
+                  "pos": 15,
+                  "field": 18,
+                  "popularity": 2,
+                  "jockey": "ルメール",
+                  "carriedWeight": 56,
+                  "corners": [
+                    16,
+                    16
+                  ],
+                  "margin": 2.2,
+                  "valid": true
+                }
+              ],
+              "score": 0.098,
+              "mark": ""
+            },
+            {
+              "num": 16,
+              "horseId": "2024105908",
+              "waku": 8,
+              "name": "レッドレヴェリー",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "吉村",
+              "trainer": "栗東武幸",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-10-18",
+                  "venue": "東京",
+                  "raceName": "2歳未勝利",
+                  "surface": "ダ",
+                  "distance": 1400,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 12,
+                  "popularity": 5,
+                  "jockey": "鮫島克駿",
+                  "carriedWeight": 56,
+                  "corners": [
+                    7,
+                    7
+                  ],
+                  "margin": 0,
+                  "valid": true
+                },
+                {
+                  "date": "2026-10-03",
+                  "venue": "京都",
+                  "raceName": "2歳未勝利",
+                  "surface": "ダ",
+                  "distance": 1400,
+                  "going": "良",
+                  "pos": 8,
+                  "field": 15,
+                  "popularity": 6,
+                  "jockey": "富田暁",
+                  "carriedWeight": 56,
+                  "corners": [
+                    7,
+                    7
+                  ],
+                  "margin": 1.7,
+                  "valid": true
+                },
+                {
+                  "date": "2026-07-25",
+                  "venue": "中京",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1400,
+                  "going": "良",
+                  "pos": 7,
+                  "field": 13,
+                  "popularity": 2,
+                  "jockey": "富田暁",
+                  "carriedWeight": 55,
+                  "corners": [
+                    8,
+                    8
+                  ],
+                  "margin": 0.8,
+                  "valid": true
+                }
+              ],
+              "score": 0.697,
+              "mark": ""
+            },
+            {
+              "num": 17,
+              "horseId": "2024106687",
+              "waku": 8,
+              "name": "レッチュベルク",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "坂井",
+              "trainer": "美浦久保田",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-08-23",
+                  "venue": "新潟",
+                  "raceName": "新潟2歳S GIII",
+                  "surface": "芝",
+                  "distance": 1600,
+                  "going": "良",
+                  "pos": 1,
+                  "field": 10,
+                  "popularity": 1,
+                  "jockey": "田辺裕信",
+                  "carriedWeight": 55,
+                  "corners": [
+                    5,
+                    4
+                  ],
+                  "margin": 0,
+                  "valid": true
+                },
+                {
+                  "date": "2026-06-20",
+                  "venue": "東京",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1600,
+                  "going": "稍重",
+                  "pos": 1,
+                  "field": 10,
+                  "popularity": 2,
+                  "jockey": "荻野極",
+                  "carriedWeight": 55,
+                  "corners": [
+                    3,
+                    3
+                  ],
+                  "margin": 0,
+                  "valid": true
+                }
+              ],
+              "score": 1.038,
+              "mark": ""
+            },
+            {
+              "num": 18,
+              "horseId": "2024101334",
+              "waku": 8,
+              "name": "ディープリメンバー",
+              "sexAge": "牡2",
+              "weight": 56,
+              "jockey": "古川吉",
+              "trainer": "栗東四位",
+              "bodyWeight": null,
+              "bodyWeightDiff": null,
+              "pastRuns": [
+                {
+                  "date": "2026-10-03",
+                  "venue": "京都",
+                  "raceName": "2歳新馬",
+                  "surface": "芝",
+                  "distance": 1600,
+                  "going": "良",
+                  "pos": 2,
+                  "field": 16,
+                  "popularity": 1,
+                  "jockey": "古川吉洋",
+                  "carriedWeight": 56,
+                  "corners": [
+                    8,
+                    8
+                  ],
+                  "margin": 0.2,
+                  "valid": true
+                }
+              ],
+              "score": 0.955,
+              "mark": ""
+            }
+          ],
+          "prediction": {
+            "honmei": {
+              "num": 2,
+              "name": "ブルージェイ"
+            },
+            "sanrenpuku": [
+              "2-4-5",
+              "2-4-11",
+              "2-5-11"
+            ],
+            "sanrentan": [
+              "2→4→5",
+              "2→5→4"
+            ],
+            "plans": {
+              "teppan": [
+                "2-4-13",
+                "2-5-13",
+                "2-11-13",
+                "4-5-13"
+              ],
+              "balance": [
+                "2-4-13",
+                "2-5-13",
+                "2-11-13",
+                "4-5-13",
+                "2-4-5",
+                "2-4-11",
+                "2-5-11"
+              ],
+              "shoubu": [
+                "2-4-5",
+                "2-4-11",
+                "2-4-13",
+                "2-5-11",
+                "2-5-13",
+                "2-11-13",
+                "4-5-11",
+                "4-5-13",
+                "2-4-14",
+                "2-5-14"
+              ]
+            },
+            "plansTan": {
+              "teppan": [
+                "2→4→13",
+                "2→13→4",
+                "13→2→4",
+                "4→2→13"
+              ],
+              "balance": [
+                "2→4→13",
+                "2→13→4",
+                "13→2→4",
+                "4→2→13",
+                "2→4→5",
+                "2→5→4",
+                "13→4→2"
+              ],
+              "shoubu": [
+                "2→4→13",
+                "2→13→4",
+                "13→2→4",
+                "4→2→13",
+                "2→4→5",
+                "2→5→4",
+                "13→4→2",
+                "2→4→11",
+                "2→5→13",
+                "2→5→11",
+                "2→13→5",
+                "2→13→11"
+              ]
+            },
+            "ana": {
+              "num": 13,
+              "name": "シェフザーデ",
+              "reason": "前走1着（18頭）がありながらスコア5位の一発候補"
+            },
+            "comment": "◎2番 ブルージェイ（スコア1.062）。近走は1-1着で評価最上位。\n対抗は○4番 サトノハクマイ、▲は5番 ブレイクソロ。\n穴候補は13番 シェフザーデ（前走1着（18頭）がありながらスコア5位の一発候補）。",
+            "shoubuSwap": {
+              "applied": true,
+              "form": "weak2-swap",
+              "from": "2026-12-13",
+              "base": [
+                "2-4-13",
+                "2-5-13",
+                "2-11-13",
+                "4-5-13",
+                "2-4-5",
+                "2-4-11",
+                "2-5-11",
+                "4-5-11",
+                "4-11-13",
+                "5-11-13"
+              ],
+              "removed": [
+                "4-11-13",
+                "5-11-13"
+              ],
+              "added": [
+                "2-4-14",
+                "2-5-14"
+              ],
+              "shadow": {
+                "pool8": [
+                  "2-4-5",
+                  "2-4-11",
+                  "2-4-13",
+                  "2-4-14",
+                  "2-5-11",
+                  "2-5-13",
+                  "2-5-14",
+                  "2-11-13",
+                  "2-11-14",
+                  "2-13-14"
+                ],
+                "fieldComposite": [
+                  "2-4-5",
+                  "2-4-11",
+                  "2-4-13",
+                  "2-4-14",
+                  "2-5-11",
+                  "2-5-13",
+                  "2-5-14",
+                  "2-11-13",
+                  "2-11-14",
+                  "2-13-14"
+                ]
+              },
+              "appliedAt": "2026-12-18T16:36:44.863Z"
+            }
+          }
+        },
+        {
+          "no": 12,
+          "raceId": "202609050612",
+          "name": "六甲アイラS",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "name": "中京",
+      "grade": "",
+      "title": "4回 6日目",
+      "category": null,
+      "desc": "",
+      "races": [
+        {
+          "no": 1,
+          "raceId": "202607040601",
+          "name": "2歳未勝利",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 2,
+          "raceId": "202607040602",
+          "name": "3歳以上1勝クラス",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 3,
+          "raceId": "202607040603",
+          "name": "3歳以上1勝クラス",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 4,
+          "raceId": "202607040604",
+          "name": "2歳未勝利",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 5,
+          "raceId": "202607040605",
+          "name": "2歳新馬",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 6,
+          "raceId": "202607040606",
+          "name": "3歳以上1勝クラス",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 7,
+          "raceId": "202607040607",
+          "name": "3歳以上1勝クラス",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 8,
+          "raceId": "202607040608",
+          "name": "3歳以上1勝クラス",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 9,
+          "raceId": "202607040609",
+          "name": "寒椿賞",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 10,
+          "raceId": "202607040610",
+          "name": "名古屋日刊S",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 11,
+          "raceId": "202607040611",
+          "name": "コールドS",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        },
+        {
+          "no": 12,
+          "raceId": "202607040612",
+          "name": "尾張特別",
+          "status": "error",
+          "error": "出馬表を抽出できませんでした (0頭)"
+        }
+      ]
+    }
+  ],
+  "quality": {
+    "errors": [
+      "中山1R: 取得エラー状態",
+      "中山2R: 取得エラー状態",
+      "中山3R: 取得エラー状態",
+      "中山4R: 取得エラー状態",
+      "中山5R: 取得エラー状態",
+      "中山6R: 取得エラー状態",
+      "中山7R: 取得エラー状態",
+      "中山8R: 取得エラー状態",
+      "中山9R: 取得エラー状態",
+      "中山10R: 取得エラー状態",
+      "中山11R: 取得エラー状態",
+      "中山12R: 取得エラー状態",
+      "阪神1R: 取得エラー状態",
+      "阪神2R: 取得エラー状態",
+      "阪神3R: 取得エラー状態",
+      "阪神4R: 取得エラー状態",
+      "阪神5R: 取得エラー状態",
+      "阪神6R: 取得エラー状態",
+      "阪神7R: 取得エラー状態",
+      "阪神8R: 取得エラー状態",
+      "阪神9R: 取得エラー状態",
+      "阪神10R: 取得エラー状態",
+      "阪神12R: 取得エラー状態",
+      "中京1R: 取得エラー状態",
+      "中京2R: 取得エラー状態",
+      "中京3R: 取得エラー状態",
+      "中京4R: 取得エラー状態",
+      "中京5R: 取得エラー状態",
+      "中京6R: 取得エラー状態",
+      "中京7R: 取得エラー状態",
+      "中京8R: 取得エラー状態",
+      "中京9R: 取得エラー状態",
+      "中京10R: 取得エラー状態",
+      "中京11R: 取得エラー状態",
+      "中京12R: 取得エラー状態"
+    ],
+    "warnings": 0,
+    "checkedAt": "2026-12-18T16:36:45.014Z"
+  }
+}

@@ -524242,8 +524242,8 @@
   },
   "2024105815": {
    "name": "カレンハウ",
-   "sire": null,
-   "damsire": null,
+   "sire": "Sungrazer",
+   "damsire": "Lord Kanaloa",
    "fetchedAt": "2026-11-20T01:33:22.471Z",
    "runs": [
     {
@@ -524326,7 +524326,12 @@
      "margin": 0.6,
      "valid": true
     }
-   ]
+   ],
+   "sireId": "2014105304",
+   "dam": "Curren Moe",
+   "damId": "2016104989",
+   "damsireId": "2008103552",
+   "pedAt": "2026-12-18T16:37:14.071Z"
   },
   "2024105817": {
    "name": "カーラベッリーナ",
